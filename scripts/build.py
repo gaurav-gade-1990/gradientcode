@@ -39,6 +39,17 @@ def main():
                    "problems": index, "plans": plans}, f, indent=1)
     for name in ("harness.py", "gc_runtime.py"):
         shutil.copy(os.path.join(ROOT, "harness", name), os.path.join(ROOT, "web", "public", name))
+    # Company interview research (problems/companies.json) is served beside the problems, minified.
+    companies_path = os.path.join(ROOT, "problems", "companies.json")
+    if os.path.exists(companies_path):
+        built = {p["slug"] for p in index}
+        companies = json.load(open(companies_path))
+        for c in companies["companies"]:  # drop links to problems that did not build
+            for q in c["questions"]:
+                q["gc"] = [s for s in q["gc"] if s in built]
+            c["topProblems"] = [s for s in c["topProblems"] if s in built]
+        with open(os.path.join(ROOT, "web", "public", "companies.json"), "w") as f:
+            json.dump(companies, f, separators=(",", ":"), ensure_ascii=False)
     print("built %d problems -> %s%s" % (len(index), os.path.relpath(OUT, ROOT), " (skipped %d)" % len(skipped) if skipped else ""))
 
 

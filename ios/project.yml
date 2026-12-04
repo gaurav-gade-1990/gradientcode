@@ -1,0 +1,65 @@
+name: GradientCode
+options:
+  bundleIdPrefix: com.gaurav.gradientcode
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    MARKETING_VERSION: "0.1"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.0"
+    DEVELOPMENT_LANGUAGE: en
+targets:
+  GradientCode:
+    type: application
+    platform: iOS
+    sources:
+      - path: GradientCode
+        excludes: [Content]
+      # The content bundle keeps its folders (problems/, katex/fonts/), so it ships as a folder reference.
+      # Build it first with `cd web && pnpm ios-content`.
+      - path: GradientCode/Content
+        type: folder
+        buildPhase: resources
+    info:
+      path: GradientCode/Info.plist
+      properties:
+        CFBundleDisplayName: GradientCode
+        CFBundleURLTypes:
+          - CFBundleURLName: com.gaurav.gradientcode
+            CFBundleURLSchemes: [gradientcode]
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.gaurav.gradientcode
+        TARGETED_DEVICE_FAMILY: "1,2"
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: 7P35459NKB
+  GradientCodeUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [GradientCodeUITests]
+    dependencies:
+      - target: GradientCode
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.gaurav.gradientcode.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: 7P35459NKB
+schemes:
+  GradientCode:
+    build:
+      targets:
+        GradientCode: all
+        GradientCodeUITests: [test]
+    test:
+      targets: [GradientCodeUITests]

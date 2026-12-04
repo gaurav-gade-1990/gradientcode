@@ -254,3 +254,28 @@ test("leadership study plans list their cases", async ({ page }) => {
     await expect(page.locator('[data-testid="plan-section"] a[href*="/problems/"]')).toHaveCount(slugs);
   }
 });
+
+test("companies list every company and link questions to problems", async ({ page }) => {
+  await page.goto("/companies");
+  await expect(page.getByTestId("company-card")).toHaveCount(12);
+  await page.getByTestId("company-card").filter({ hasText: "Oracle" }).click();
+  await expect(page.getByTestId("company-title")).toHaveText("Oracle");
+  await expect(page.getByTestId("question").first()).toBeVisible();
+  const all = await page.getByTestId("question").count();
+  // The round filter narrows the list, and "Confirmed only" hides the unverified reports.
+  await page.getByTestId("round-filter").getByText(/^System design · \d+$/).click();
+  await expect(page.getByTestId("question-group")).toHaveCount(1);
+  await page.getByTestId("round-filter").getByText(/^All rounds/).click();
+  await page.getByLabel("Confirmed only").check();
+  expect(await page.getByTestId("question").count()).toBeLessThan(all);
+  // A practice link opens the problem it names.
+  await page.getByTestId("practice-link").first().click();
+  await expect(page.getByTestId("problem-title")).toBeVisible();
+});
+
+test("the company prep study plan resolves every problem", async ({ page }) => {
+  await page.goto("/study-plans/austin-ai-company-prep");
+  await expect(page.getByTestId("plan-title")).toContainText("Austin AI Company Prep");
+  await expect(page.getByTestId("plan-section")).toHaveCount(8);
+  await expect(page.locator('[data-testid="plan-section"] a[href*="/problems/"]')).toHaveCount(53);
+});

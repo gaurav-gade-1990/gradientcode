@@ -355,5 +355,105 @@
         ]
       }
     ]
+  },
+  {
+    "id": "austin-ai-company-prep",
+    "title": "Austin AI Company Prep (8 weeks)",
+    "description": "Eight weeks of problems mapped to what Oracle, Google, NVIDIA, Apple and eight more companies ask senior AI and forward-deployed engineers. Pair it with the Companies pages.",
+    "sections": [
+      {
+        "title": "Week 1 · ML warm-up",
+        "slugs": [
+          "stable-softmax",
+          "top-k-per-row",
+          "logistic-regression-gd",
+          "k-means",
+          "roc-auc",
+          "precision-recall-f1"
+        ]
+      },
+      {
+        "title": "Week 2 · LLM internals",
+        "slugs": [
+          "scaled-dot-product-attention",
+          "multi-head-attention",
+          "causal-attention-mask",
+          "transformer-block-forward",
+          "rotary-position-embedding",
+          "top-k-top-p-sampling",
+          "beam-search",
+          "bpe-tokenizer-training"
+        ]
+      },
+      {
+        "title": "Week 3 · Inference and GPU",
+        "slugs": [
+          "kv-cache-decoding",
+          "grouped-query-attention",
+          "continuous-batching-scheduler",
+          "speculative-decoding-acceptance",
+          "int8-absmax-quantization",
+          "lora-forward-and-merge",
+          "gpu-capacity-planner"
+        ]
+      },
+      {
+        "title": "Week 4 · RAG and evaluation",
+        "slugs": [
+          "hybrid-search-rrf",
+          "recursive-chunker",
+          "context-packing",
+          "grounded-answer-check",
+          "llm-judge-position-swap",
+          "prompt-regression-gate",
+          "internal-knowledge-slack-bot",
+          "document-intake-pipeline"
+        ]
+      },
+      {
+        "title": "Week 5 · Agents and FDE cases",
+        "slugs": [
+          "react-tool-loop",
+          "parallel-tool-dag",
+          "mcp-jsonrpc-dispatch",
+          "human-approval-gates",
+          "agent-loop-detection",
+          "prompt-injection-quarantine",
+          "returns-refunds-agent",
+          "multi-tenant-support-platform"
+        ]
+      },
+      {
+        "title": "Week 6 · Production and classical ML",
+        "slugs": [
+          "ab-test-significance",
+          "ks-drift-detector",
+          "ewma-anomaly-detection",
+          "canary-analysis",
+          "decision-tree-classifier",
+          "token-bucket-rate-limiter",
+          "idempotent-tool-execution",
+          "transactional-outbox"
+        ]
+      },
+      {
+        "title": "Week 7 · Leadership and stories",
+        "slugs": [
+          "pushing-back-ceo-deadline",
+          "explaining-eval-regression",
+          "influence-without-authority-stories",
+          "conflict-and-failure-stories"
+        ]
+      },
+      {
+        "title": "Week 8 · Full-loop designs",
+        "slugs": [
+          "llm-gateway-cost-controls",
+          "agent-eval-observability",
+          "self-hosted-llm-serving",
+          "bank-kyc-agent"
+        ]
+      }
+    ]
   }
 ]

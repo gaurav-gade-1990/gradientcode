@@ -13,7 +13,8 @@
     "preview": "vite preview --port 5180",
     "typecheck": "tsc --noEmit",
     "e2e": "playwright test",
-    "deploy": "pnpm build && npx -y wrangler@4.20.0 pages deploy dist --project-name gradientcode --branch main --commit-dirty=true"
+    "deploy": "pnpm build && npx -y wrangler@4.20.0 pages deploy dist --project-name gradientcode --branch main --commit-dirty=true",
+    "ios-content": "python3 ../scripts/build.py && vite build --ssr ios-content/prerender.tsx --outDir ios-content/dist --emptyOutDir && node ios-content/dist/prerender.js"
   },
   "dependencies": {
     "@monaco-editor/react": "4.7.0",

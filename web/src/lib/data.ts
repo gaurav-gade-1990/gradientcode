@@ -1,4 +1,4 @@
-import type { DesignProblem, Problem, ProblemIndex, ProblemSummary, StudyPlan, TrackKey } from "./types";
+import type { CompanyIndex, DesignProblem, Problem, ProblemIndex, ProblemSummary, StudyPlan, TrackKey } from "./types";
 
 const BASE = import.meta.env.BASE_URL;
 
@@ -75,4 +75,22 @@ export function normalizeIndex(idx: ProblemIndex): ProblemIndex {
 
 export function trackOf(p: ProblemSummary): TrackKey {
   return p.track ?? trackForId(p.id);
+}
+
+let companiesPromise: Promise<CompanyIndex> | null = null;
+
+/** Company interview research, built from problems/companies.json. */
+export function loadCompanies(): Promise<CompanyIndex> {
+  if (!companiesPromise) {
+    companiesPromise = fetch(`${BASE}companies.json`)
+      .then((r) => {
+        if (!r.ok) throw new Error(`companies.json: HTTP ${r.status}`);
+        return r.json() as Promise<CompanyIndex>;
+      })
+      .catch((e) => {
+        companiesPromise = null;
+        throw e;
+      });
+  }
+  return companiesPromise;
 }

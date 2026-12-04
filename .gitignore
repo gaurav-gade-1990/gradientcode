@@ -8,6 +8,11 @@ web/public/harness.py
 test-results/
 playwright-report/
 web/public/gc_runtime.py
+web/public/companies.json
 .pyodide-local/
 dist-artifact/
 .wrangler/
+web/ios-content/dist/
+ios/GradientCode/Content/
+ios/*.xcodeproj/
+web/playwright.chrome.config.ts

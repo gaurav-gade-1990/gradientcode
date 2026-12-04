@@ -50,6 +50,9 @@ export function NavLinks() {
       <NavLink to="/study-plans" className={linkCls}>
         Study Plans
       </NavLink>
+      <NavLink to="/companies" className={linkCls}>
+        Companies
+      </NavLink>
       <NavLink to="/profile" className={linkCls}>
         Profile
       </NavLink>

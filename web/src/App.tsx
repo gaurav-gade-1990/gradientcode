@@ -4,6 +4,8 @@ import ProblemList from "./pages/ProblemList";
 import StudyPlans from "./pages/StudyPlans";
 import StudyPlanPage from "./pages/StudyPlanPage";
 import Profile from "./pages/Profile";
+import Companies from "./pages/Companies";
+import CompanyPage from "./pages/CompanyPage";
 
 const ProblemPage = lazy(() => import("./pages/ProblemPage"));
 
@@ -16,6 +18,8 @@ export default function App() {
         <Route path="/problems/:slug" element={<ProblemPage />} />
         <Route path="/study-plans" element={<StudyPlans />} />
         <Route path="/study-plans/:id" element={<StudyPlanPage />} />
+        <Route path="/companies" element={<Companies />} />
+        <Route path="/companies/:id" element={<CompanyPage />} />
         <Route path="/profile" element={<Profile />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

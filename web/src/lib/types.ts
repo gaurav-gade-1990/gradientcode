@@ -141,3 +141,52 @@ export interface DesignProblem {
 export function isDesign(p: Problem | DesignProblem): p is DesignProblem {
   return p.meta.type === "design" || "rubric" in p;
 }
+
+/** Interview research for one company (problems/companies.json, served as /companies.json). */
+export type GreenCardEdge = "strong" | "some" | "none";
+
+export interface CompanyRole {
+  title: string;
+  location: string;
+  pay: string;
+  status: string;
+}
+
+export interface CompanyQuestion {
+  round: string;
+  text: string;
+  topics: string[];
+  sourceUrl: string;
+  sourceLabel: string;
+  frequency: "widely reported" | "several reports" | "reported once";
+  /** false = seen only in a search preview of a page that could not be opened. */
+  verified: boolean;
+  /** GradientCode problem slugs to practise with. */
+  gc: string[];
+  /** Styx modules, chapters or design-problem sets to study. */
+  styx: string[];
+}
+
+export interface Company {
+  id: string;
+  name: string;
+  tier: 1 | 2 | 3;
+  austin: string;
+  gc: GreenCardEdge;
+  gcNote: string;
+  comp: string;
+  roles: CompanyRole[];
+  loop: string[];
+  emphasis: string[];
+  fit: string;
+  questions: CompanyQuestion[];
+  roundCounts: Record<string, number>;
+  topProblems: string[];
+}
+
+export interface CompanyIndex {
+  version: number;
+  asOf: string;
+  rounds: string[];
+  companies: Company[];
+}
