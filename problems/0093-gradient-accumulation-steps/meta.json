@@ -1,0 +1,19 @@
+{
+  "id": 93,
+  "slug": "gradient-accumulation-steps",
+  "title": "Gradient Accumulation Steps",
+  "difficulty": "Medium",
+  "category": "optim",
+  "tags": ["Optimizers", "Distributed Training", "Linear Models"],
+  "mode": "function",
+  "entry": "train_with_grad_accumulation",
+  "signature": "def train_with_grad_accumulation(X, y, w, b, lr, micro_batch_size, accum_steps) -> tuple",
+  "compare": {"rtol": 1e-6, "atol": 1e-9},
+  "time_limit_ms": 2000,
+  "hints": [
+    "Group the micro-batches into windows of accum_steps. Inside a window, compute every micro-batch gradient at the same (w, b), add them up, and step once at the end of the window. Then reset the accumulator.",
+    "The window's step must equal one large-batch step on the window's rows, whose loss divides by the window's row count. A micro-batch's mean gradient already divides by its own size, so scale it by m_j / n_window.",
+    "Scaling by 1 / accum_steps is right only when every micro-batch is full and the window is full. The last micro-batch and the last window can both be short, and the last window still gets its step."
+  ],
+  "related": ["data-parallel-gradient-averaging", "linear-regression-gradient-descent", "sgd-momentum"]
+}
