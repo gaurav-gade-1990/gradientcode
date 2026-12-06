@@ -279,3 +279,31 @@ test("the company prep study plan resolves every problem", async ({ page }) => {
   await expect(page.getByTestId("plan-section")).toHaveCount(8);
   await expect(page.locator('[data-testid="plan-section"] a[href*="/problems/"]')).toHaveCount(53);
 });
+
+test("my plan opens on today's day, with linked items and ticks that persist", async ({ page }) => {
+  await page.clock.setFixedTime(new Date("2026-12-09T09:00:00"));
+  await page.goto("/plan");
+  await expect(page.getByTestId("daily-plan-title")).toContainText("8-Week Daily Plan");
+  const today = page.getByTestId("plan-today");
+  await expect(today).toContainText("Wed Dec 9");
+  await expect(page.getByTestId("plan-week-tab")).toHaveCount(8);
+  await expect(page.getByTestId("plan-week")).toContainText("Week 1");
+  // Tick an item, reload, and it stays ticked.
+  const box = today.getByRole("checkbox").last();
+  await box.click();
+  await expect(box).toHaveAttribute("aria-checked", "true");
+  await page.reload();
+  await expect(page.getByTestId("plan-today").getByRole("checkbox").last()).toHaveAttribute("aria-checked", "true");
+  // Another week, then a problem link opens the problem.
+  await page.getByTestId("plan-week-tab").nth(4).click();
+  await expect(page.getByTestId("plan-week")).toContainText("Week 5");
+  await page.getByTestId("plan-day").first().getByTestId("plan-link").filter({ hasText: "ReAct" }).click();
+  await expect(page.getByTestId("problem-title")).toBeVisible();
+});
+
+test("my plan shows day 1 before the plan starts", async ({ page }) => {
+  await page.clock.setFixedTime(new Date("2026-12-06T09:00:00"));
+  await page.goto("/plan");
+  await expect(page.getByTestId("plan-today")).toContainText("Mon Dec 7");
+  await expect(page.getByText("Starts Monday")).toBeVisible();
+});

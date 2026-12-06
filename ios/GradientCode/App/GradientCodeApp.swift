@@ -24,11 +24,11 @@ struct GradientCodeApp: App {
 }
 
 struct RootView: View {
-    enum TabKey: Hashable { case problems, plans, companies, profile }
+    enum TabKey: Hashable { case myPlan, problems, plans, companies, profile }
 
     @Environment(ContentStore.self) private var content
     @Environment(JudgeEngine.self) private var judge
-    @State private var tab: TabKey = .problems
+    @State private var tab: TabKey = .myPlan
     @State private var paths: [TabKey: NavigationPath] = [:]
 
     private func path(_ key: TabKey) -> Binding<NavigationPath> {
@@ -41,6 +41,7 @@ struct RootView: View {
                 ContentUnavailableView("Content missing", systemImage: "exclamationmark.triangle", description: Text(error))
             } else {
                 TabView(selection: $tab) {
+                    Tab("My Plan", systemImage: "calendar", value: .myPlan) { NavigationStack(path: path(.myPlan)) { DailyPlanView() } }
                     Tab("Problems", systemImage: "list.bullet.rectangle", value: .problems) { NavigationStack(path: path(.problems)) { ProblemListView() } }
                     Tab("Study Plans", systemImage: "map", value: .plans) { NavigationStack(path: path(.plans)) { StudyPlansView() } }
                     Tab("Companies", systemImage: "building.2", value: .companies) { NavigationStack(path: path(.companies)) { CompaniesView() } }
@@ -56,7 +57,7 @@ struct RootView: View {
         #endif
     }
 
-    /// gradientcode://problems/<slug>, gradientcode://study-plans/<id>, gradientcode://companies/<id>
+    /// gradientcode://plan, gradientcode://problems/<slug>, gradientcode://study-plans/<id>, gradientcode://companies/<id>
     /// (the site's paths, so https://gradient.appres.ai/... links translate one to one).
     private func open(_ url: URL) {
         let parts = ([url.host()].compactMap { $0 } + url.pathComponents).filter { $0 != "/" }
@@ -67,6 +68,7 @@ struct RootView: View {
         case "study-plans": (.plans, id.map(Route.plan))
         case "companies": (.companies, id.map(Route.company))
         case "profile": (.profile, nil)
+        case "plan": (.myPlan, nil)
         default: nil
         }
         guard let (key, route) = target else { return }

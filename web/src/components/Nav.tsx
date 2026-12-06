@@ -47,6 +47,9 @@ export function NavLinks() {
       <NavLink to="/problemset" className={({ isActive }) => linkCls({ isActive: isActive || pathname === "/" })}>
         Problems
       </NavLink>
+      <NavLink to="/plan" className={linkCls}>
+        My Plan
+      </NavLink>
       <NavLink to="/study-plans" className={linkCls}>
         Study Plans
       </NavLink>

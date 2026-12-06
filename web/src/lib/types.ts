@@ -190,3 +190,45 @@ export interface CompanyIndex {
   rounds: string[];
   companies: Company[];
 }
+
+/** The day-by-day prep plan (problems/daily-plan.json, served as /daily-plan.json). */
+export interface PlanItem {
+  id: string;
+  block: string;
+  minutes: number;
+  app: "gradient" | "styx" | "none";
+  text: string;
+  meta?: string;
+  /** GradientCode path: problems/<slug>, companies/<id>, profile. */
+  gc?: string;
+  /** Styx app target (module:m32, family:M01, ...). */
+  styx?: string;
+  /** Styx web reader hash route (#/concept/4). */
+  styxWeb?: string;
+}
+
+export interface PlanDay {
+  date: string;
+  dow: string;
+  kind: "weekday" | "mock" | "review";
+  label: string;
+  items: PlanItem[];
+}
+
+export interface PlanWeek {
+  n: number;
+  title: string;
+  dates: string;
+  exit: string;
+  jobs: string;
+  days: PlanDay[];
+}
+
+export interface DailyPlan {
+  id: string;
+  title: string;
+  start: string;
+  end: string;
+  doc: string;
+  weeks: PlanWeek[];
+}

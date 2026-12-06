@@ -181,3 +181,18 @@ export function completeDesign(slug: string, checked: number, total: number, sec
   });
   return sub;
 }
+
+// ------------------------------------------------------------ daily plan
+
+/** Plan items ticked off by hand, keyed by item id, valued by the time they were ticked. */
+export function getPlanDone(): Record<string, number> {
+  return read<Record<string, number>>("gc:plan:done", {});
+}
+
+export function setPlanDone(id: string, done: boolean) {
+  const all = getPlanDone();
+  if (done) all[id] = Date.now();
+  else delete all[id];
+  write("gc:plan:done", all);
+  notify();
+}
