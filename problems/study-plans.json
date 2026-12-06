@@ -455,5 +455,61 @@
         ]
       }
     ]
+  },
+  {
+    "id": "agent-reliability-evals",
+    "title": "Agent Reliability and Evals",
+    "description": "Make agents safe to ship: handle failures, inject faults, sweep crash points, score trajectories, red-team the agent, and gate the release on all of it.",
+    "sections": [
+      {
+        "title": "Failure handling",
+        "slugs": [
+          "retry-with-backoff",
+          "circuit-breaker",
+          "idempotent-tool-execution",
+          "agent-loop-detection",
+          "durable-workflow-replay"
+        ]
+      },
+      {
+        "title": "Fault injection",
+        "slugs": [
+          "agent-fault-injection-matrix",
+          "crash-point-sweep"
+        ]
+      },
+      {
+        "title": "Evals",
+        "slugs": [
+          "pass-at-k",
+          "llm-judge-position-swap",
+          "trajectory-eval-scorer",
+          "prompt-regression-gate"
+        ]
+      },
+      {
+        "title": "Safety",
+        "slugs": [
+          "prompt-injection-quarantine",
+          "tool-permission-scopes",
+          "red-team-suite-runner"
+        ]
+      },
+      {
+        "title": "Release",
+        "slugs": [
+          "canary-analysis",
+          "shadow-deployment-diff",
+          "trace-critical-path"
+        ]
+      },
+      {
+        "title": "Design",
+        "slugs": [
+          "agent-eval-observability",
+          "agent-reliability-test-platform"
+        ]
+      }
+    ]
   }
 ]

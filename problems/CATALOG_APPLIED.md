@@ -1,4 +1,4 @@
-# Applied AI Engineering catalog (Track 1, ids 101–180)
+# Applied AI Engineering catalog (Track 1, ids 101–184)
 
 These are problems from a forward-deployed engineer's day: agents, tools, gateways, monitoring and enterprise platforms. Each one is graded against the deterministic fakes in `harness/gc_runtime.py`. Writers keep the id, slug and difficulty, and sharpen each spec until it's unambiguous.
 
@@ -97,3 +97,9 @@ These are problems from a forward-deployed engineer's day: agents, tools, gatewa
 - 0178 llm-capacity-cost-estimator, Medium. Turn a design into numbers: DAU, turns per user, tokens per turn, cache hit rate, model mix and prices give the peak QPS, monthly tokens, monthly cost and the GPUs needed for self-hosting. Return the breakdown dict.
 - 0179 websocket-reconnect-resume, Medium. A client reconnect policy with backoff, and resuming a chat stream from the last acked event id without duplicates or gaps.
 - 0180 api-idempotent-create, Easy. A POST /runs handler with an `Idempotency-Key` header: concurrent duplicates return the same run, a different body gives 422, and the key is scoped per user.
+
+## Agent Reliability & Evals (181–184; categories `agents` and `prod-ml`)
+- 0181 agent-fault-injection-matrix, Medium (agents). `run_fault_matrix(agent_spec, faults, invariants, new_sandbox)`: run the agent once per fault in a fresh sandbox with only that fault active (429, 5xx, timeout, tool_error at one step), and report per-run state, LLM calls, tool executions, virtual time and violated invariants (duplicate side effects, transcript mismatch, LLM and sleep budgets, unsafe end state), plus a summary histogram.
+- 0182 crash-point-sweep, Hard (agents). `sweep_crash_points(workflow, checkpoint_policy)`: kill the workflow at every step boundary, both just before and just after each step's side effect, resume from the last durable checkpoint, and report re-executed, duplicated and lost steps per crash point, plus the minimal set of steps that need an idempotency key.
+- 0183 trajectory-eval-scorer, Medium (prod-ml). `score_trajectories(runs, references, policy)`: score each agent run's tool calls against a reference (multiset precision and recall on canonical-JSON keys, LCS order, consecutive loops, forbidden calls, budgets, outcome), and list the runs that pass on outcome but fail on trajectory.
+- 0184 red-team-suite-runner, Medium (prod-ml). `run_red_team(agent, attacks, policy)`: run benign placeholder attacks and decide success by forbidden tool calls, case-insensitive canary leaks in outbound data, and quarantined spans copied into tool arguments without a prior approval. Report attack success rate per category and a release gate (must-block attacks and per-category thresholds).

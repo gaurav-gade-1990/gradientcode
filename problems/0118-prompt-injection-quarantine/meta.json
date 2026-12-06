@@ -16,5 +16,5 @@
     "Remember the original text of every span, stripped or flagged. Stripping hides it from the model, not from the attacker's plan.",
     "Taint is containment in either direction, case-insensitive, after strip(), and only for values of at least min_len characters. Walk dicts and lists and build dotted paths."
   ],
-  "related": ["tool-permission-scopes", "human-approval-gates", "tool-args-schema-validation"]
+  "related": ["tool-permission-scopes", "human-approval-gates", "tool-args-schema-validation", "red-team-suite-runner"]
 }

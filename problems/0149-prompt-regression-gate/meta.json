@@ -16,5 +16,5 @@
     "Compare drops in integers: block when 100 * (baseline_passes - new_passes) > max_drop_pp * n. Subtracting two float rates puts 0.8 - 0.7 just above 0.1.",
     "Only slices with at least min_slice cases can block. Report the small ones anyway, with gated set to False."
   ],
-  "related": ["pass-at-k", "llm-judge-position-swap", "shadow-deployment-diff"]
+  "related": ["pass-at-k", "llm-judge-position-swap", "shadow-deployment-diff", "red-team-suite-runner"]
 }
