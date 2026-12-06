@@ -1,0 +1,20 @@
+{
+  "id": 182,
+  "slug": "crash-point-sweep",
+  "title": "Crash-Point Sweep for Exactly-Once Resume",
+  "difficulty": "Hard",
+  "category": "agents",
+  "tags": ["Durable Execution", "Fault Injection", "Idempotency"],
+  "mode": "driver",
+  "entry": "sweep_crash_points",
+  "signature": "def sweep_crash_points(workflow, checkpoint_policy) -> dict",
+  "compare": {"rtol": 1e-9, "atol": 1e-9},
+  "time_limit_ms": 2000,
+  "hints": [
+    "Write one function that runs a single scenario: a fresh downstream (execution counters plus the dedup store) and an empty checkpoint store, a first run that raises at the crash point, then a resume from the last checkpoint. Call it once with no crash for the baseline and once per crash point.",
+    "Only the worker's memory dies. The checkpoint store and the downstream's counters and dedup store must survive the crash, or a re-run step looks like a first run.",
+    "Put the crash checks in the right place relative to the checkpoint write: for write = after_effect the order is effect, crash point, checkpoint; for before_effect it is checkpoint, crash point, effect.",
+    "Crash point k = len(steps) is real: every step has finished, but the steps after the last checkpoint run again on resume. A step needs a key exactly when it has a side effect and is re-run in at least one row."
+  ],
+  "related": ["durable-workflow-replay", "idempotent-tool-execution", "agent-fault-injection-matrix", "saga-compensation"]
+}
