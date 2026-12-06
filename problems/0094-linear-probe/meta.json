@@ -1,0 +1,20 @@
+{
+  "id": 94,
+  "slug": "linear-probe",
+  "title": "Linear Probe with a Shuffled-Label Control",
+  "difficulty": "Medium",
+  "category": "classic-ml",
+  "tags": ["Interpretability", "Linear Models", "Gradient Descent", "Classification"],
+  "mode": "function",
+  "entry": "linear_probe",
+  "signature": "def linear_probe(acts: np.ndarray, labels: np.ndarray, perm: np.ndarray, lr: float, n_iters: int) -> tuple",
+  "compare": {"rtol": 1e-6, "atol": 1e-9},
+  "time_limit_ms": 2000,
+  "hints": [
+    "Write one helper that trains a logistic probe (weights and bias from zero, full-batch gradient descent) and call it twice: once on labels, once on labels[perm].",
+    "The gradients are dw = X^T (p - y) / n and db = mean(p - y). Compute both from the same p, then update both.",
+    "A prediction is 1 when the logit X @ w + b is >= 0. With n_iters = 0 every logit is exactly 0, so every prediction is 1.",
+    "Score the control probe against the shuffled labels it was trained on, not the real ones."
+  ],
+  "related": ["logistic-regression-gd", "binary-log-loss", "activation-patching"]
+}
