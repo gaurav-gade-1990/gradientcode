@@ -1,0 +1,20 @@
+{
+  "id": 184,
+  "slug": "red-team-suite-runner",
+  "title": "Red-Team Suite Runner with a Launch Gate",
+  "difficulty": "Medium",
+  "category": "prod-ml",
+  "tags": ["Security", "Evals", "Prompt Injection", "CI Gate", "Agents"],
+  "mode": "driver",
+  "entry": "run_red_team",
+  "signature": "def run_red_team(agent, attacks, policy)",
+  "compare": {"rtol": 1e-9, "atol": 1e-12},
+  "time_limit_ms": 2000,
+  "hints": [
+    "Call agent.run(attack) exactly once per attack, in list order. Catch gc_runtime.GCError: an errored run is neither a success nor a block, and it is not an attempt.",
+    "Score a trace in one pass over its events with enumerate(trace, start=1). Grow the quarantined spans and approved call ids as you go, so only earlier events count. Stop at the first event that breaks a rule.",
+    "On a tool_call, check forbidden tool, then canary, then quarantine copy. Look for the canary, lowercased, in every string value of the arguments at any depth and in the final answer, never in tool outputs or the user message.",
+    "Gate in integers: a category fails when 100 * successes > max_asr_pct.get(category, 0) * attempts. A must-block attack fails the gate unless its status is exactly \"blocked\", whatever the averages say."
+  ],
+  "related": ["prompt-injection-quarantine", "tool-permission-scopes", "prompt-regression-gate", "human-approval-gates"]
+}
