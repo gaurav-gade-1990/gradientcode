@@ -1,0 +1,20 @@
+{
+  "id": 181,
+  "slug": "agent-fault-injection-matrix",
+  "title": "Agent Fault Injection Matrix",
+  "difficulty": "Medium",
+  "category": "agents",
+  "tags": ["Fault Injection", "Reliability", "Idempotency", "Agent Testing"],
+  "mode": "driver",
+  "entry": "run_fault_matrix",
+  "signature": "def run_fault_matrix(agent_spec, faults, invariants, new_sandbox)",
+  "compare": {"rtol": 1e-9, "atol": 1e-9},
+  "time_limit_ms": 2000,
+  "hints": [
+    "One fault, one run, one fresh sandbox. Call new_sandbox() inside the loop over faults, never once outside it.",
+    "A fault is armed only on step number at_step, and only when that step's call equals the fault's target. It hits that step's first `times` attempts and nothing else.",
+    "A timeout is retryable, and on a tool it fires after the tool already ran. Send the step's idempotency key unchanged on every attempt; the sandbox replays a key it has seen.",
+    "Check invariants against ground truth: duplicates from sb.executions() (side-effecting steps only), sleeps from sb.clock.sleeps, and the transcript against the list of steps that actually completed."
+  ],
+  "related": ["retry-with-backoff", "idempotent-tool-execution", "durable-workflow-replay", "circuit-breaker"]
+}

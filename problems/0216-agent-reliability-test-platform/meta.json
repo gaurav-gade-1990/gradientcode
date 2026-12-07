@@ -1,0 +1,3 @@
+{"id": 216, "slug": "agent-reliability-test-platform", "title": "Agent Reliability Test Platform", "type": "design",
+ "difficulty": "Hard", "category": "design-complex", "tags": ["Fault Injection", "Evals", "Red Teaming", "Deterministic Replay", "Release Gates", "DORA"],
+ "time_minutes": 75, "related": ["agent-fault-injection-matrix", "crash-point-sweep", "trajectory-eval-scorer", "red-team-suite-runner", "durable-workflow-replay", "prompt-regression-gate"]}

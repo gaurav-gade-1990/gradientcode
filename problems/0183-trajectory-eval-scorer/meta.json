@@ -1,0 +1,20 @@
+{
+  "id": 183,
+  "slug": "trajectory-eval-scorer",
+  "title": "Score Agent Trajectories, Not Just Answers",
+  "difficulty": "Medium",
+  "category": "prod-ml",
+  "tags": ["Evals", "Agents", "Tool Use"],
+  "mode": "function",
+  "entry": "score_trajectories",
+  "signature": "def score_trajectories(runs, references, policy)",
+  "compare": {"rtol": 1e-9, "atol": 1e-12},
+  "time_limit_ms": 2000,
+  "hints": [
+    "Turn every call into one string before comparing anything: the tool name, a space, then json.dumps of the args kept by arg_keys with sort_keys=True and separators=(',', ':'). Do it for the run's calls and the reference's calls alike.",
+    "Required and optional calls are multisets. With Counters, matched = sum of min(run count, required count) per key; whatever is left of a key can be excused by optional copies; the rest is extra. Precision is matched / (matched + extra).",
+    "Order is the longest common subsequence of the required list and the run's call list, divided by the number of required calls. A loop is a call whose key equals the key of the call right before it.",
+    "Guard every division: no required calls means recall = order = 1.0, and matched + extra = 0 means precision = 1.0. Gate on the unrounded ratios, and remember a forbidden call fails the trajectory on its own."
+  ],
+  "related": ["agent-loop-detection", "prompt-regression-gate", "pass-at-k", "llm-judge-position-swap"]
+}

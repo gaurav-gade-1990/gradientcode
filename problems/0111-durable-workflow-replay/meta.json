@@ -16,5 +16,5 @@
     "Past the end of the history, run the activity live and append its event to `history` before resuming the workflow. A crash right after must not lose it.",
     "When the workflow returns, check that it consumed the whole history. Leftover events mean the code changed under a running workflow."
   ],
-  "related": ["plan-and-execute-replan", "human-approval-gates", "saga-compensation"]
+  "related": ["plan-and-execute-replan", "human-approval-gates", "saga-compensation", "crash-point-sweep"]
 }

@@ -15,5 +15,5 @@
     "Canonical JSON means json.dumps(args, sort_keys=True). Two dicts with the same content in a different key order are the same request.",
     "Expire lazily: on lookup, if now - stored_at >= ttl, delete the entry and treat the call as new. Don't store failures, so a retry can run the tool again."
   ],
-  "related": ["retry-with-backoff", "api-idempotent-create", "durable-workflow-replay", "signed-webhook-delivery"]
+  "related": ["retry-with-backoff", "api-idempotent-create", "durable-workflow-replay", "signed-webhook-delivery", "crash-point-sweep"]
 }
