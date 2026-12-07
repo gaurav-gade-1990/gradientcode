@@ -43,6 +43,9 @@ writeFileSync(join(OUT, "companies.json"), JSON.stringify(companies));
 // The daily prep plan, as built for the site.
 copyFileSync(join(PUBLIC, "daily-plan.json"), join(OUT, "daily-plan.json"));
 
+// The study method guide, prerendered like problem text.
+writeFileSync(join(OUT, "study-method.html"), html(readFileSync(join(PUBLIC, "study-method.md"), "utf8"), true)!);
+
 // The judge: the site's own worker and Python harness.
 for (const name of ["pyodide-worker.js", "harness.py", "gc_runtime.py"]) copyFileSync(join(PUBLIC, name), join(OUT, name));
 

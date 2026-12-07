@@ -5,6 +5,7 @@ import StudyPlans from "./pages/StudyPlans";
 import StudyPlanPage from "./pages/StudyPlanPage";
 import Profile from "./pages/Profile";
 import DailyPlanPage from "./pages/DailyPlanPage";
+import StudyMethodPage from "./pages/StudyMethodPage";
 import Companies from "./pages/Companies";
 import CompanyPage from "./pages/CompanyPage";
 
@@ -20,6 +21,7 @@ export default function App() {
         <Route path="/study-plans" element={<StudyPlans />} />
         <Route path="/study-plans/:id" element={<StudyPlanPage />} />
         <Route path="/plan" element={<DailyPlanPage />} />
+        <Route path="/plan/method" element={<StudyMethodPage />} />
         <Route path="/companies" element={<Companies />} />
         <Route path="/companies/:id" element={<CompanyPage />} />
         <Route path="/profile" element={<Profile />} />

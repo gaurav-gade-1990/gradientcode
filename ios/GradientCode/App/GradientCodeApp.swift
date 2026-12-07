@@ -57,7 +57,7 @@ struct RootView: View {
         #endif
     }
 
-    /// gradientcode://plan, gradientcode://problems/<slug>, gradientcode://study-plans/<id>, gradientcode://companies/<id>
+    /// gradientcode://plan, gradientcode://plan/method, gradientcode://problems/<slug>, gradientcode://study-plans/<id>, gradientcode://companies/<id>
     /// (the site's paths, so https://gradient.appres.ai/... links translate one to one).
     private func open(_ url: URL) {
         let parts = ([url.host()].compactMap { $0 } + url.pathComponents).filter { $0 != "/" }
@@ -68,7 +68,7 @@ struct RootView: View {
         case "study-plans": (.plans, id.map(Route.plan))
         case "companies": (.companies, id.map(Route.company))
         case "profile": (.profile, nil)
-        case "plan": (.myPlan, nil)
+        case "plan": (.myPlan, id == "method" ? .studyMethod : nil)
         default: nil
         }
         guard let (key, route) = target else { return }
@@ -100,6 +100,7 @@ enum Route: Hashable {
     case problem(String)
     case plan(String)
     case company(String)
+    case studyMethod
 }
 
 extension View {
@@ -109,6 +110,7 @@ extension View {
             case .problem(let slug): ProblemDetailView(slug: slug)
             case .plan(let id): StudyPlanDetailView(planId: id)
             case .company(let id): CompanyDetailView(companyId: id)
+            case .studyMethod: StudyMethodView()
             }
         }
     }

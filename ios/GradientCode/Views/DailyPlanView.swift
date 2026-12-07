@@ -14,6 +14,9 @@ struct DailyPlanView: View {
             let all = plan.weeks.flatMap { $0.days.flatMap(\.items) }
             List {
                 Section {
+                    NavigationLink(value: Route.studyMethod) {
+                        Label("How to study: the method and template", systemImage: "brain.head.profile")
+                    }
                     VStack(alignment: .leading, spacing: 6) {
                         ProgressView(value: Double(all.filter(progress.isPlanDone).count), total: Double(max(all.count, 1)))
                         Text("\(all.filter(progress.isPlanDone).count) of \(all.count) items done").font(.caption).foregroundStyle(.secondary)

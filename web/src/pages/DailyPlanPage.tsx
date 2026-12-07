@@ -152,6 +152,13 @@ export default function DailyPlanPage() {
             </a>
             .
           </p>
+          <Link
+            to="/plan/method"
+            className="mt-3 inline-flex h-8 items-center rounded-lg bg-fill3 px-3 text-[13px] font-medium text-strong hover:bg-fill2"
+            data-testid="method-link"
+          >
+            How to study: the method and template →
+          </Link>
         </div>
         <div className="text-right">
           <div className="text-[22px] font-semibold text-strong">
