@@ -8,6 +8,8 @@ final class ContentStore {
     private(set) var index: ProblemIndex?
     private(set) var companies: CompanyIndex?
     private(set) var loadError: String?
+    /// The day-by-day prep plan; nil when the bundle has none.
+    private(set) var dailyPlan: DailyPlan?
     private var docCache: [String: ProblemDoc] = [:]
 
     init(directory: URL? = Bundle.main.url(forResource: "Content", withExtension: nil)) {
@@ -15,6 +17,7 @@ final class ContentStore {
         do {
             index = try Self.decode(ProblemIndex.self, at: self.directory.appending(path: "index.json"))
             companies = try Self.decode(CompanyIndex.self, at: self.directory.appending(path: "companies.json"))
+            dailyPlan = try? Self.decode(DailyPlan.self, at: self.directory.appending(path: "daily-plan.json"))
         } catch {
             loadError = "Could not read the bundled content: \(error.localizedDescription)"
         }

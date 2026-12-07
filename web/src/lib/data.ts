@@ -1,4 +1,4 @@
-import type { CompanyIndex, DesignProblem, Problem, ProblemIndex, ProblemSummary, StudyPlan, TrackKey } from "./types";
+import type { DailyPlan, CompanyIndex, DesignProblem, Problem, ProblemIndex, ProblemSummary, StudyPlan, TrackKey } from "./types";
 
 const BASE = import.meta.env.BASE_URL;
 
@@ -93,4 +93,22 @@ export function loadCompanies(): Promise<CompanyIndex> {
       });
   }
   return companiesPromise;
+}
+
+let planPromise: Promise<DailyPlan> | null = null;
+
+/** The day-by-day prep plan, built from problems/daily-plan.json. */
+export function loadDailyPlan(): Promise<DailyPlan> {
+  if (!planPromise) {
+    planPromise = fetch(`${BASE}daily-plan.json`)
+      .then((r) => {
+        if (!r.ok) throw new Error(`daily-plan.json: HTTP ${r.status}`);
+        return r.json() as Promise<DailyPlan>;
+      })
+      .catch((e) => {
+        planPromise = null;
+        throw e;
+      });
+  }
+  return planPromise;
 }

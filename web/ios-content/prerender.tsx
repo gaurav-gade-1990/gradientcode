@@ -40,6 +40,9 @@ const companies = JSON.parse(readFileSync(join(PUBLIC, "companies.json"), "utf8"
 for (const c of companies.companies) for (const q of c.questions) q.html = html(q.text, true);
 writeFileSync(join(OUT, "companies.json"), JSON.stringify(companies));
 
+// The daily prep plan, as built for the site.
+copyFileSync(join(PUBLIC, "daily-plan.json"), join(OUT, "daily-plan.json"));
+
 // The judge: the site's own worker and Python harness.
 for (const name of ["pyodide-worker.js", "harness.py", "gc_runtime.py"]) copyFileSync(join(PUBLIC, name), join(OUT, name));
 

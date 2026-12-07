@@ -50,6 +50,19 @@ def main():
             c["topProblems"] = [s for s in c["topProblems"] if s in built]
         with open(os.path.join(ROOT, "web", "public", "companies.json"), "w") as f:
             json.dump(companies, f, separators=(",", ":"), ensure_ascii=False)
+    # The daily prep plan (problems/daily-plan.json, from scripts/make_daily_plan.py), minified. A link to a problem
+    # that did not build loses its link but keeps its text.
+    plan_path = os.path.join(ROOT, "problems", "daily-plan.json")
+    if os.path.exists(plan_path):
+        built = {p["slug"] for p in index}
+        plan = json.load(open(plan_path))
+        for w in plan["weeks"]:
+            for d in w["days"]:
+                for it in d["items"]:
+                    if it.get("gc", "").startswith("problems/") and it["gc"].split("/", 1)[1] not in built:
+                        del it["gc"]
+        with open(os.path.join(ROOT, "web", "public", "daily-plan.json"), "w") as f:
+            json.dump(plan, f, separators=(",", ":"), ensure_ascii=False)
     print("built %d problems -> %s%s" % (len(index), os.path.relpath(OUT, ROOT), " (skipped %d)" % len(skipped) if skipped else ""))
 
 

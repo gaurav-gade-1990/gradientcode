@@ -209,3 +209,47 @@ struct CompanyIndex: Codable {
     let rounds: [String]
     let companies: [Company]
 }
+
+// MARK: - Daily plan (problems/daily-plan.json)
+
+struct PlanItem: Codable, Hashable, Identifiable {
+    let id: String
+    let block: String
+    let minutes: Int
+    let app: String
+    let text: String
+    let meta: String?
+    /// GradientCode path: problems/<slug>, companies/<id>, profile.
+    let gc: String?
+    /// Styx app target: module:m32, family:M01, framework:dp01, unified:UF01, jobs:ai.
+    let styx: String?
+    let styxWeb: String?
+}
+
+struct PlanDay: Codable, Hashable, Identifiable {
+    let date: String
+    let dow: String
+    let kind: String
+    let label: String
+    let items: [PlanItem]
+    var id: String { date }
+}
+
+struct PlanWeek: Codable, Hashable, Identifiable {
+    let n: Int
+    let title: String
+    let dates: String
+    let exit: String
+    let jobs: String
+    let days: [PlanDay]
+    var id: Int { n }
+}
+
+struct DailyPlan: Codable {
+    let id: String
+    let title: String
+    let start: String
+    let end: String
+    let doc: String
+    let weeks: [PlanWeek]
+}

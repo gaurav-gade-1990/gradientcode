@@ -1,0 +1,2766 @@
+{
+ "id": "austin-8-week",
+ "title": "Austin $300K+ AI Role: 8-Week Daily Plan",
+ "start": "2026-12-07",
+ "end": "2027-01-31",
+ "doc": "https://claude.ai/artifact/7azgMuPtxowaXAaWQgDmsj",
+ "weeks": [
+  {
+   "n": 1,
+   "title": "ML warm-up",
+   "dates": "Dec 7 – Dec 13",
+   "exit": "6 of 6 solved; 1 story drafted",
+   "jobs": "Rewrite your resume with reliability metrics, and send 10 referral asks",
+   "days": [
+    {
+     "date": "2026-12-07",
+     "dow": "mon",
+     "kind": "weekday",
+     "label": "Mon Dec 7",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: How language models work",
+       "styx": "module:m31",
+       "styxWeb": "#/concept/1",
+       "meta": "Styx chapter 1",
+       "id": "w1-mon-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/stable-softmax",
+       "text": "1. Stable Softmax",
+       "meta": "Easy · code",
+       "id": "w1-mon-2"
+      },
+      {
+       "block": "Depth · design",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Worked example: case UF03 Lead Qualification Agent",
+       "styx": "unified:UF03",
+       "styxWeb": "#/unified/UF03",
+       "meta": "Styx design case",
+       "id": "w1-mon-3"
+      },
+      {
+       "block": "Depth · design",
+       "minutes": 25,
+       "app": "gradient",
+       "gc": "problems/lead-qualification-agent",
+       "text": "203. Lead Qualification Agent: 35-minute answer, then score it against the rubric",
+       "meta": "Easy · design",
+       "id": "w1-mon-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w1-mon-5"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "dow": "tue",
+     "kind": "weekday",
+     "label": "Tue Dec 8",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Evals and golden sets",
+       "styx": "module:m32",
+       "styxWeb": "#/concept/4",
+       "meta": "Styx chapter 4",
+       "id": "w1-tue-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/top-k-per-row",
+       "text": "9. Top-k per Row",
+       "meta": "Medium · code",
+       "id": "w1-tue-2"
+      },
+      {
+       "block": "Depth · coding",
+       "minutes": 20,
+       "app": "styx",
+       "text": "Python family M01, plus 2 drills",
+       "styx": "family:M01",
+       "styxWeb": "#/families/M01",
+       "meta": "Styx coding round",
+       "id": "w1-tue-3"
+      },
+      {
+       "block": "Depth · coding",
+       "minutes": 20,
+       "app": "styx",
+       "text": "Python family M02, plus 2 drills",
+       "styx": "family:M02",
+       "styxWeb": "#/families/M02",
+       "meta": "Styx coding round",
+       "id": "w1-tue-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w1-tue-5"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "dow": "wed",
+     "kind": "weekday",
+     "label": "Wed Dec 9",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: The forward deployed engineer",
+       "styx": "module:m30",
+       "styxWeb": "#/concept/9",
+       "meta": "Styx chapter 9",
+       "id": "w1-wed-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/logistic-regression-gd",
+       "text": "13. Logistic Regression with Gradient Descent",
+       "meta": "Medium · code",
+       "id": "w1-wed-2"
+      },
+      {
+       "block": "Depth · second problem",
+       "minutes": 40,
+       "app": "gradient",
+       "gc": "problems/precision-recall-f1",
+       "text": "26. Macro Precision, Recall and F1",
+       "meta": "Easy · code",
+       "id": "w1-wed-3"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w1-wed-4"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "dow": "thu",
+     "kind": "weekday",
+     "label": "Thu Dec 10",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Evals and Golden Sets 101",
+       "styx": "module:m32",
+       "styxWeb": "#/concept/4",
+       "meta": "Styx · the niche",
+       "id": "w1-thu-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/k-means",
+       "text": "17. k-Means Clustering (Lloyd's Algorithm)",
+       "meta": "Medium · code",
+       "id": "w1-thu-2"
+      },
+      {
+       "block": "Depth · reliability niche",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "problems/retry-with-backoff",
+       "text": "124. Retry LLM Calls with Backoff and Jitter",
+       "meta": "Easy · code",
+       "id": "w1-thu-3"
+      },
+      {
+       "block": "Depth · reliability niche",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "problems/circuit-breaker",
+       "text": "125. Circuit Breaker for a Model Provider",
+       "meta": "Medium · code",
+       "id": "w1-thu-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w1-thu-5"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "dow": "fri",
+     "kind": "weekday",
+     "label": "Fri Dec 11",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Hash maps, sets and Big-O",
+       "styx": "module:c01",
+       "styxWeb": "#/concept/31",
+       "meta": "Styx chapter 31",
+       "id": "w1-fri-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/roc-auc",
+       "text": "27. ROC AUC with Ties",
+       "meta": "Medium · code",
+       "id": "w1-fri-2"
+      },
+      {
+       "block": "Depth · stories and company",
+       "minutes": 20,
+       "app": "none",
+       "text": "Story 1: an incident you prevented or fixed. Draft it with a number and your role",
+       "id": "w1-fri-3"
+      },
+      {
+       "block": "Depth · stories and company",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "companies/oracle",
+       "text": "Company page: Oracle",
+       "meta": "Confirmed questions, Practise first list",
+       "id": "w1-fri-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w1-fri-5"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "dow": "sat",
+     "kind": "mock",
+     "label": "Sat Dec 12",
+     "items": [
+      {
+       "block": "Mock loop",
+       "minutes": 45,
+       "app": "gradient",
+       "gc": "problems/structured-output-repair",
+       "text": "116. Repair and Validate Structured Output: unseen, 45 minutes, talk the whole time",
+       "meta": "Medium · code",
+       "id": "w1-sat-1"
+      },
+      {
+       "block": "Mock loop",
+       "minutes": 45,
+       "app": "gradient",
+       "gc": "problems/meeting-notes-coworker",
+       "text": "205. Meeting Notes Coworker: unseen design, 45 minutes",
+       "meta": "Easy · design",
+       "id": "w1-sat-2"
+      },
+      {
+       "block": "Mock loop",
+       "minutes": 30,
+       "app": "none",
+       "text": "Debrief: score both against the rubric and add misses to the redo list",
+       "id": "w1-sat-3"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "dow": "sun",
+     "kind": "review",
+     "label": "Sun Dec 13",
+     "items": [
+      {
+       "block": "Review",
+       "minutes": 30,
+       "app": "gradient",
+       "gc": "profile",
+       "text": "Redo every problem that needed a hint this week, cold",
+       "meta": "Your solved list",
+       "id": "w1-sun-1"
+      },
+      {
+       "block": "Review",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "problems/streaming-tool-call-assembly",
+       "text": "115. Assemble Streamed Tool Calls: cold, no hints",
+       "meta": "Medium · code",
+       "id": "w1-sun-2"
+      },
+      {
+       "block": "Review",
+       "minutes": 10,
+       "app": "styx",
+       "text": "Python family M03, plus 2 drills",
+       "styx": "family:M03",
+       "styxWeb": "#/families/M03",
+       "meta": "Styx coding round",
+       "id": "w1-sun-3"
+      },
+      {
+       "block": "Review",
+       "minutes": 0,
+       "app": "none",
+       "text": "Plan next week. Exit check: 6 of 6 solved; 1 story drafted",
+       "id": "w1-sun-4"
+      },
+      {
+       "block": "Job search (outside the 2 hours)",
+       "minutes": 0,
+       "app": "styx",
+       "text": "Rewrite your resume with reliability metrics, and send 10 referral asks",
+       "styx": "jobs:ai",
+       "styxWeb": "#/jobs",
+       "meta": "Styx jobs board",
+       "id": "w1-sun-5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "LLM internals",
+   "dates": "Dec 14 – Dec 20",
+   "exit": "Attention written from memory in 20 minutes",
+   "jobs": "Get 15 applications in by Dec 20",
+   "days": [
+    {
+     "date": "2026-12-14",
+     "dow": "mon",
+     "kind": "weekday",
+     "label": "Mon Dec 14",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: RAG: retrieval-augmented generation",
+       "styx": "module:m01",
+       "styxWeb": "#/concept/2",
+       "meta": "Styx chapter 2",
+       "id": "w2-mon-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/scaled-dot-product-attention",
+       "text": "63. Scaled Dot-Product Attention",
+       "meta": "Medium · code",
+       "id": "w2-mon-2"
+      },
+      {
+       "block": "Depth · design",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Worked example: case UF02 Internal Knowledge Assistant",
+       "styx": "unified:UF02",
+       "styxWeb": "#/unified/UF02",
+       "meta": "Styx design case",
+       "id": "w2-mon-3"
+      },
+      {
+       "block": "Depth · design",
+       "minutes": 25,
+       "app": "gradient",
+       "gc": "problems/mcp-tool-platform",
+       "text": "208. Shared MCP Tool Platform: 35-minute answer, then score it against the rubric",
+       "meta": "Medium · design",
+       "id": "w2-mon-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w2-mon-5"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "dow": "tue",
+     "kind": "weekday",
+     "label": "Tue Dec 15",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Chunking, embeddings and vector stores",
+       "styx": "module:m02",
+       "styxWeb": "#/concept/3",
+       "meta": "Styx chapter 3",
+       "id": "w2-tue-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/multi-head-attention",
+       "text": "65. Multi-Head Self-Attention",
+       "meta": "Medium · code",
+       "id": "w2-tue-2"
+      },
+      {
+       "block": "Depth · coding",
+       "minutes": 20,
+       "app": "styx",
+       "text": "Python family M04, plus 2 drills",
+       "styx": "family:M04",
+       "styxWeb": "#/families/M04",
+       "meta": "Styx coding round",
+       "id": "w2-tue-3"
+      },
+      {
+       "block": "Depth · coding",
+       "minutes": 20,
+       "app": "styx",
+       "text": "Python family M05, plus 2 drills",
+       "styx": "family:M05",
+       "styxWeb": "#/families/M05",
+       "meta": "Styx coding round",
+       "id": "w2-tue-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w2-tue-5"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "dow": "wed",
+     "kind": "weekday",
+     "label": "Wed Dec 16",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Hybrid search and reranking",
+       "styx": "module:m03",
+       "styxWeb": "#/concept/10",
+       "meta": "Styx chapter 10",
+       "id": "w2-wed-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/causal-attention-mask",
+       "text": "64. Causal Attention Mask with Offset",
+       "meta": "Easy · code",
+       "id": "w2-wed-2"
+      },
+      {
+       "block": "Depth · second problem",
+       "minutes": 40,
+       "app": "gradient",
+       "gc": "problems/top-k-top-p-sampling",
+       "text": "71. Temperature, Top-k and Top-p Sampling",
+       "meta": "Medium · code",
+       "id": "w2-wed-3"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w2-wed-4"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "dow": "thu",
+     "kind": "weekday",
+     "label": "Thu Dec 17",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Eval harnesses, LLM judges and A/B tests",
+       "styx": "module:m05",
+       "styxWeb": "#/concept/12",
+       "meta": "Styx · the niche",
+       "id": "w2-thu-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/transformer-block-forward",
+       "text": "68. Pre-LN Transformer Block Forward",
+       "meta": "Hard · code",
+       "id": "w2-thu-2"
+      },
+      {
+       "block": "Depth · reliability niche",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "problems/saga-compensation",
+       "text": "173. Crash-Safe Saga with Compensations",
+       "meta": "Hard · code",
+       "id": "w2-thu-3"
+      },
+      {
+       "block": "Depth · reliability niche",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "problems/agent-task-queue-leases",
+       "text": "163. Agent Task Queue with Leases",
+       "meta": "Hard · code",
+       "id": "w2-thu-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w2-thu-5"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "dow": "fri",
+     "kind": "weekday",
+     "label": "Fri Dec 18",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Query rewriting and contextual retrieval",
+       "styx": "module:m04",
+       "styxWeb": "#/concept/11",
+       "meta": "Styx chapter 11",
+       "id": "w2-fri-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/rotary-position-embedding",
+       "text": "67. Rotary Position Embedding (RoPE)",
+       "meta": "Medium · code",
+       "id": "w2-fri-2"
+      },
+      {
+       "block": "Depth · stories and company",
+       "minutes": 20,
+       "app": "none",
+       "text": "Story 2: an eval that caught a regression. Draft it with a number and your role",
+       "id": "w2-fri-3"
+      },
+      {
+       "block": "Depth · stories and company",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "companies/google",
+       "text": "Company page: Google",
+       "meta": "Confirmed questions, Practise first list",
+       "id": "w2-fri-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w2-fri-5"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "dow": "sat",
+     "kind": "mock",
+     "label": "Sat Dec 19",
+     "items": [
+      {
+       "block": "Mock loop",
+       "minutes": 45,
+       "app": "gradient",
+       "gc": "problems/beam-search",
+       "text": "70. Beam Search Decoding: unseen, 45 minutes, talk the whole time",
+       "meta": "Medium · code",
+       "id": "w2-sat-1"
+      },
+      {
+       "block": "Mock loop",
+       "minutes": 45,
+       "app": "gradient",
+       "gc": "problems/code-review-agent",
+       "text": "210. PR Code Review Agent: unseen design, 45 minutes",
+       "meta": "Medium · design",
+       "id": "w2-sat-2"
+      },
+      {
+       "block": "Mock loop",
+       "minutes": 30,
+       "app": "none",
+       "text": "Debrief: score both against the rubric and add misses to the redo list",
+       "id": "w2-sat-3"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "dow": "sun",
+     "kind": "review",
+     "label": "Sun Dec 20",
+     "items": [
+      {
+       "block": "Review",
+       "minutes": 30,
+       "app": "gradient",
+       "gc": "profile",
+       "text": "Redo every problem that needed a hint this week, cold",
+       "meta": "Your solved list",
+       "id": "w2-sun-1"
+      },
+      {
+       "block": "Review",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "problems/bpe-tokenizer-training",
+       "text": "73. BPE Tokenizer Training: cold, no hints",
+       "meta": "Hard · code",
+       "id": "w2-sun-2"
+      },
+      {
+       "block": "Review",
+       "minutes": 10,
+       "app": "styx",
+       "text": "Python family M06, plus 2 drills",
+       "styx": "family:M06",
+       "styxWeb": "#/families/M06",
+       "meta": "Styx coding round",
+       "id": "w2-sun-3"
+      },
+      {
+       "block": "Review",
+       "minutes": 0,
+       "app": "none",
+       "text": "Plan next week. Exit check: Attention written from memory in 20 minutes",
+       "id": "w2-sun-4"
+      },
+      {
+       "block": "Job search (outside the 2 hours)",
+       "minutes": 0,
+       "app": "styx",
+       "text": "Get 15 applications in by Dec 20",
+       "styx": "jobs:ai",
+       "styxWeb": "#/jobs",
+       "meta": "Styx jobs board",
+       "id": "w2-sun-5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Inference and GPU",
+   "dates": "Dec 21 – Dec 27",
+   "exit": "Portfolio repo started",
+   "jobs": "Light week: follow up on referrals and applications",
+   "days": [
+    {
+     "date": "2026-12-21",
+     "dow": "mon",
+     "kind": "weekday",
+     "label": "Mon Dec 21",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Cost: tokens, caching and model routing",
+       "styx": "module:m33",
+       "styxWeb": "#/concept/7",
+       "meta": "Styx chapter 7",
+       "id": "w3-mon-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/kv-cache-decoding",
+       "text": "69. KV-Cache Decoding",
+       "meta": "Hard · code",
+       "id": "w3-mon-2"
+      },
+      {
+       "block": "Depth · design",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Worked example: case UF10 Enterprise AI Coworker Platform",
+       "styx": "unified:UF10",
+       "styxWeb": "#/unified/UF10",
+       "meta": "Styx design case",
+       "id": "w3-mon-3"
+      },
+      {
+       "block": "Depth · design",
+       "minutes": 25,
+       "app": "gradient",
+       "gc": "problems/shared-ai-coworker-platform",
+       "text": "211. Shared AI Coworker Platform: 35-minute answer, then score it against the rubric",
+       "meta": "Medium · design",
+       "id": "w3-mon-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w3-mon-5"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "dow": "tue",
+     "kind": "weekday",
+     "label": "Tue Dec 22",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Serving agents: streaming, queues, durable runs",
+       "styx": "module:m15",
+       "styxWeb": "#/concept/20",
+       "meta": "Styx chapter 20",
+       "id": "w3-tue-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/grouped-query-attention",
+       "text": "76. Grouped-Query Attention",
+       "meta": "Medium · code",
+       "id": "w3-tue-2"
+      },
+      {
+       "block": "Depth · coding",
+       "minutes": 20,
+       "app": "styx",
+       "text": "Python family M07, plus 2 drills",
+       "styx": "family:M07",
+       "styxWeb": "#/families/M07",
+       "meta": "Styx coding round",
+       "id": "w3-tue-3"
+      },
+      {
+       "block": "Depth · coding",
+       "minutes": 20,
+       "app": "styx",
+       "text": "Python family M08, plus 2 drills",
+       "styx": "family:M08",
+       "styxWeb": "#/families/M08",
+       "meta": "Styx coding round",
+       "id": "w3-tue-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w3-tue-5"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "dow": "wed",
+     "kind": "weekday",
+     "label": "Wed Dec 23",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Cloud platforms and infrastructure",
+       "styx": "module:m25",
+       "styxWeb": "#/concept/21",
+       "meta": "Styx chapter 21",
+       "id": "w3-wed-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/continuous-batching-scheduler",
+       "text": "129. Continuous Batching Scheduler (vLLM-style)",
+       "meta": "Hard · code",
+       "id": "w3-wed-2"
+      },
+      {
+       "block": "Depth · second problem",
+       "minutes": 40,
+       "app": "gradient",
+       "gc": "problems/lora-forward-and-merge",
+       "text": "79. LoRA Forward and Merge",
+       "meta": "Easy · code",
+       "id": "w3-wed-3"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w3-wed-4"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "dow": "thu",
+     "kind": "weekday",
+     "label": "Thu Dec 24",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Agent Fault Injection 101",
+       "styx": "module:m34",
+       "styxWeb": "#/concept/12",
+       "meta": "Styx · the niche",
+       "id": "w3-thu-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/speculative-decoding-acceptance",
+       "text": "81. Speculative Decoding Acceptance",
+       "meta": "Hard · code",
+       "id": "w3-thu-2"
+      },
+      {
+       "block": "Depth · reliability niche",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "problems/durable-workflow-replay",
+       "text": "111. Durable Workflow Replay",
+       "meta": "Hard · code",
+       "id": "w3-thu-3"
+      },
+      {
+       "block": "Depth · reliability niche",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "problems/agent-fault-injection-matrix",
+       "text": "181. Agent Fault Injection Matrix",
+       "meta": "Medium · code",
+       "id": "w3-thu-4"
+      },
+      {
+       "block": "Depth · reliability niche",
+       "minutes": 0,
+       "app": "none",
+       "text": "Portfolio repo: point the harness at a real tool-using agent and log results",
+       "id": "w3-thu-5"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w3-thu-6"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "dow": "fri",
+     "kind": "weekday",
+     "label": "Fri Dec 25",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: RAG system design end to end",
+       "styx": "module:m06",
+       "styxWeb": "#/concept/13",
+       "meta": "Styx chapter 13",
+       "id": "w3-fri-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/int8-absmax-quantization",
+       "text": "78. Int8 Absmax Quantization",
+       "meta": "Medium · code",
+       "id": "w3-fri-2"
+      },
+      {
+       "block": "Depth · stories and company",
+       "minutes": 20,
+       "app": "none",
+       "text": "Story 3: a cost or latency trade-off made with data. Draft it with a number and your role",
+       "id": "w3-fri-3"
+      },
+      {
+       "block": "Depth · stories and company",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "companies/nvidia",
+       "text": "Company page: NVIDIA",
+       "meta": "Confirmed questions, Practise first list",
+       "id": "w3-fri-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w3-fri-5"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "dow": "sat",
+     "kind": "mock",
+     "label": "Sat Dec 26",
+     "items": [
+      {
+       "block": "Mock loop",
+       "minutes": 45,
+       "app": "gradient",
+       "gc": "problems/gpu-capacity-planner",
+       "text": "130. GPU Capacity Planner for a 70B Model: unseen, 45 minutes, talk the whole time",
+       "meta": "Medium · code",
+       "id": "w3-sat-1"
+      },
+      {
+       "block": "Mock loop",
+       "minutes": 45,
+       "app": "gradient",
+       "gc": "problems/healthcare-prior-auth",
+       "text": "213. Healthcare Prior Authorization Agents: unseen design, 45 minutes",
+       "meta": "Hard · design",
+       "id": "w3-sat-2"
+      },
+      {
+       "block": "Mock loop",
+       "minutes": 30,
+       "app": "none",
+       "text": "Debrief: score both against the rubric and add misses to the redo list",
+       "id": "w3-sat-3"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "dow": "sun",
+     "kind": "review",
+     "label": "Sun Dec 27",
+     "items": [
+      {
+       "block": "Review",
+       "minutes": 30,
+       "app": "gradient",
+       "gc": "profile",
+       "text": "Redo every problem that needed a hint this week, cold",
+       "meta": "Your solved list",
+       "id": "w3-sun-1"
+      },
+      {
+       "block": "Review",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "problems/tool-result-budgeting",
+       "text": "122. Fit Tool Results into a Token Budget: cold, no hints",
+       "meta": "Easy · code",
+       "id": "w3-sun-2"
+      },
+      {
+       "block": "Review",
+       "minutes": 10,
+       "app": "styx",
+       "text": "Python family M09, plus 2 drills",
+       "styx": "family:M09",
+       "styxWeb": "#/families/M09",
+       "meta": "Styx coding round",
+       "id": "w3-sun-3"
+      },
+      {
+       "block": "Review",
+       "minutes": 0,
+       "app": "none",
+       "text": "Plan next week. Exit check: Portfolio repo started",
+       "id": "w3-sun-4"
+      },
+      {
+       "block": "Job search (outside the 2 hours)",
+       "minutes": 0,
+       "app": "styx",
+       "text": "Light week: follow up on referrals and applications",
+       "styx": "jobs:ai",
+       "styxWeb": "#/jobs",
+       "meta": "Styx jobs board",
+       "id": "w3-sun-5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "RAG and evaluation",
+   "dates": "Dec 28 – Jan 3",
+   "exit": "4 of 5 unseen Mediums in 30 minutes",
+   "jobs": "Book recruiter calls for the week of Jan 5",
+   "days": [
+    {
+     "date": "2026-12-28",
+     "dow": "mon",
+     "kind": "weekday",
+     "label": "Mon Dec 28",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Evals and golden sets",
+       "styx": "module:m32",
+       "styxWeb": "#/concept/4",
+       "meta": "Styx chapter 4",
+       "id": "w4-mon-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/hybrid-search-rrf",
+       "text": "154. Hybrid Search with Reciprocal Rank Fusion",
+       "meta": "Easy · code",
+       "id": "w4-mon-2"
+      },
+      {
+       "block": "Depth · design",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Worked example: case UF02 Internal Knowledge Assistant",
+       "styx": "unified:UF02",
+       "styxWeb": "#/unified/UF02",
+       "meta": "Styx design case",
+       "id": "w4-mon-3"
+      },
+      {
+       "block": "Depth · design",
+       "minutes": 25,
+       "app": "gradient",
+       "gc": "problems/internal-knowledge-slack-bot",
+       "text": "202. Internal Knowledge Slack Bot: 35-minute answer, then score it against the rubric",
+       "meta": "Easy · design",
+       "id": "w4-mon-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w4-mon-5"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "dow": "tue",
+     "kind": "weekday",
+     "label": "Tue Dec 29",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Eval harnesses, LLM judges and A/B tests",
+       "styx": "module:m05",
+       "styxWeb": "#/concept/12",
+       "meta": "Styx chapter 12",
+       "id": "w4-tue-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/recursive-chunker",
+       "text": "153. Recursive Document Chunker with Overlap",
+       "meta": "Medium · code",
+       "id": "w4-tue-2"
+      },
+      {
+       "block": "Depth · coding",
+       "minutes": 20,
+       "app": "styx",
+       "text": "Python family M10, plus 2 drills",
+       "styx": "family:M10",
+       "styxWeb": "#/families/M10",
+       "meta": "Styx coding round",
+       "id": "w4-tue-3"
+      },
+      {
+       "block": "Depth · coding",
+       "minutes": 20,
+       "app": "styx",
+       "text": "Python family M11, plus 2 drills",
+       "styx": "family:M11",
+       "styxWeb": "#/families/M11",
+       "meta": "Styx coding round",
+       "id": "w4-tue-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w4-tue-5"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "dow": "wed",
+     "kind": "weekday",
+     "label": "Wed Dec 30",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Observability: traces, drift and alerts",
+       "styx": "module:m14",
+       "styxWeb": "#/concept/19",
+       "meta": "Styx chapter 19",
+       "id": "w4-wed-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/context-packing",
+       "text": "157. Pack Retrieved Chunks into a Token Budget",
+       "meta": "Medium · code",
+       "id": "w4-wed-2"
+      },
+      {
+       "block": "Depth · second problem",
+       "minutes": 40,
+       "app": "gradient",
+       "gc": "problems/prompt-regression-gate",
+       "text": "149. Golden-Set Gate for a Prompt Change",
+       "meta": "Easy · code",
+       "id": "w4-wed-3"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w4-wed-4"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "dow": "thu",
+     "kind": "weekday",
+     "label": "Thu Dec 31",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Agent Fault Injection 101: the crash-point sweep",
+       "styx": "module:m34",
+       "styxWeb": "#/concept/12",
+       "meta": "Styx · the niche",
+       "id": "w4-thu-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/grounded-answer-check",
+       "text": "158. Grounded Answer Check with One Repair",
+       "meta": "Medium · code",
+       "id": "w4-thu-2"
+      },
+      {
+       "block": "Depth · reliability niche",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "problems/crash-point-sweep",
+       "text": "182. Crash-Point Sweep for Exactly-Once Resume",
+       "meta": "Hard · code",
+       "id": "w4-thu-3"
+      },
+      {
+       "block": "Depth · reliability niche",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "problems/pass-at-k",
+       "text": "144. Unbiased pass@k Release Gate",
+       "meta": "Easy · code",
+       "id": "w4-thu-4"
+      },
+      {
+       "block": "Depth · reliability niche",
+       "minutes": 0,
+       "app": "none",
+       "text": "Portfolio repo: point the harness at a real tool-using agent and log results",
+       "id": "w4-thu-5"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w4-thu-6"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "dow": "fri",
+     "kind": "weekday",
+     "label": "Fri Jan 1",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Agentic RAG",
+       "styx": "module:m21",
+       "styxWeb": "#/concept/27",
+       "meta": "Styx chapter 27",
+       "id": "w4-fri-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/llm-judge-position-swap",
+       "text": "145. Position-Swapped LLM Judge with Human Agreement",
+       "meta": "Medium · code",
+       "id": "w4-fri-2"
+      },
+      {
+       "block": "Depth · stories and company",
+       "minutes": 20,
+       "app": "none",
+       "text": "Story 4: a conflict with a stakeholder. Draft it with a number and your role",
+       "id": "w4-fri-3"
+      },
+      {
+       "block": "Depth · stories and company",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "companies/apple",
+       "text": "Company page: Apple",
+       "meta": "Confirmed questions, Practise first list",
+       "id": "w4-fri-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w4-fri-5"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "dow": "sat",
+     "kind": "mock",
+     "label": "Sat Jan 2",
+     "items": [
+      {
+       "block": "Mock loop",
+       "minutes": 45,
+       "app": "gradient",
+       "gc": "problems/semantic-cache",
+       "text": "127. Tenant-Safe Semantic Cache: unseen, 45 minutes, talk the whole time",
+       "meta": "Medium · code",
+       "id": "w4-sat-1"
+      },
+      {
+       "block": "Mock loop",
+       "minutes": 45,
+       "app": "gradient",
+       "gc": "problems/document-intake-pipeline",
+       "text": "204. Document Intake Pipeline: unseen design, 45 minutes",
+       "meta": "Easy · design",
+       "id": "w4-sat-2"
+      },
+      {
+       "block": "Mock loop",
+       "minutes": 30,
+       "app": "none",
+       "text": "Debrief: score both against the rubric and add misses to the redo list",
+       "id": "w4-sat-3"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "dow": "sun",
+     "kind": "review",
+     "label": "Sun Jan 3",
+     "items": [
+      {
+       "block": "Review",
+       "minutes": 30,
+       "app": "gradient",
+       "gc": "profile",
+       "text": "Redo every problem that needed a hint this week, cold",
+       "meta": "Your solved list",
+       "id": "w4-sun-1"
+      },
+      {
+       "block": "Review",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "problems/model-router",
+       "text": "126. Cost-Aware Model Router with Fallback: cold, no hints",
+       "meta": "Medium · code",
+       "id": "w4-sun-2"
+      },
+      {
+       "block": "Review",
+       "minutes": 10,
+       "app": "styx",
+       "text": "Python family M12, plus 2 drills",
+       "styx": "family:M12",
+       "styxWeb": "#/families/M12",
+       "meta": "Styx coding round",
+       "id": "w4-sun-3"
+      },
+      {
+       "block": "Review",
+       "minutes": 0,
+       "app": "none",
+       "text": "Plan next week. Exit check: 4 of 5 unseen Mediums in 30 minutes",
+       "id": "w4-sun-4"
+      },
+      {
+       "block": "Job search (outside the 2 hours)",
+       "minutes": 0,
+       "app": "styx",
+       "text": "Book recruiter calls for the week of Jan 5",
+       "styx": "jobs:ai",
+       "styxWeb": "#/jobs",
+       "meta": "Styx jobs board",
+       "id": "w4-sun-5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Agents and FDE cases",
+   "dates": "Jan 4 – Jan 10",
+   "exit": "Design mock at 70% or more of the rubric",
+   "jobs": "First screens, Tier 3 companies first",
+   "days": [
+    {
+     "date": "2027-01-04",
+     "dow": "mon",
+     "kind": "weekday",
+     "label": "Mon Jan 4",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Tools, function calling and agents",
+       "styx": "module:m08",
+       "styxWeb": "#/concept/5",
+       "meta": "Styx chapter 5",
+       "id": "w5-mon-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/react-tool-loop",
+       "text": "101. ReAct Tool Loop",
+       "meta": "Easy · code",
+       "id": "w5-mon-2"
+      },
+      {
+       "block": "Depth · design",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Worked example: case UF01 Returns and Refunds Assistant",
+       "styx": "unified:UF01",
+       "styxWeb": "#/unified/UF01",
+       "meta": "Styx design case",
+       "id": "w5-mon-3"
+      },
+      {
+       "block": "Depth · design",
+       "minutes": 25,
+       "app": "gradient",
+       "gc": "problems/returns-refunds-agent",
+       "text": "201. Returns & Refunds Agent: 35-minute answer, then score it against the rubric",
+       "meta": "Easy · design",
+       "id": "w5-mon-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w5-mon-5"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "dow": "tue",
+     "kind": "weekday",
+     "label": "Tue Jan 5",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Agent state machines and LangGraph",
+       "styx": "module:m07",
+       "styxWeb": "#/concept/6",
+       "meta": "Styx chapter 6",
+       "id": "w5-tue-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/parallel-tool-dag",
+       "text": "103. Parallel Tool Calls over a DAG",
+       "meta": "Medium · code",
+       "id": "w5-tue-2"
+      },
+      {
+       "block": "Depth · coding",
+       "minutes": 20,
+       "app": "styx",
+       "text": "Python family M13, plus 2 drills",
+       "styx": "family:M13",
+       "styxWeb": "#/families/M13",
+       "meta": "Styx coding round",
+       "id": "w5-tue-3"
+      },
+      {
+       "block": "Depth · coding",
+       "minutes": 20,
+       "app": "styx",
+       "text": "Python family M14, plus 2 drills",
+       "styx": "family:M14",
+       "styxWeb": "#/families/M14",
+       "meta": "Styx coding round",
+       "id": "w5-tue-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w5-tue-5"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-06",
+     "dow": "wed",
+     "kind": "weekday",
+     "label": "Wed Jan 6",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Multi-agent systems: supervisors and handoffs",
+       "styx": "module:m09",
+       "styxWeb": "#/concept/14",
+       "meta": "Styx chapter 14",
+       "id": "w5-wed-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/mcp-jsonrpc-dispatch",
+       "text": "114. MCP Server JSON-RPC Dispatch",
+       "meta": "Medium · code",
+       "id": "w5-wed-2"
+      },
+      {
+       "block": "Depth · second problem",
+       "minutes": 40,
+       "app": "gradient",
+       "gc": "problems/prompt-injection-quarantine",
+       "text": "118. Quarantine Prompt Injection in Tool Output",
+       "meta": "Medium · code",
+       "id": "w5-wed-3"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w5-wed-4"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "dow": "thu",
+     "kind": "weekday",
+     "label": "Thu Jan 7",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Evals and Golden Sets 101: trajectory evals",
+       "styx": "module:m32",
+       "styxWeb": "#/concept/4",
+       "meta": "Styx · the niche",
+       "id": "w5-thu-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/human-approval-gates",
+       "text": "110. Human Approval Gates for Risky Tools",
+       "meta": "Medium · code",
+       "id": "w5-thu-2"
+      },
+      {
+       "block": "Depth · reliability niche",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "problems/trajectory-eval-scorer",
+       "text": "183. Score Agent Trajectories, Not Just Answers",
+       "meta": "Medium · code",
+       "id": "w5-thu-3"
+      },
+      {
+       "block": "Depth · reliability niche",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "problems/shadow-deployment-diff",
+       "text": "148. Shadow Deployment Diff Report",
+       "meta": "Easy · code",
+       "id": "w5-thu-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w5-thu-5"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "dow": "fri",
+     "kind": "weekday",
+     "label": "Fri Jan 8",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Planning, human in the loop and memory",
+       "styx": "module:m10",
+       "styxWeb": "#/concept/15",
+       "meta": "Styx chapter 15",
+       "id": "w5-fri-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/agent-loop-detection",
+       "text": "102. Agent Loop Detection",
+       "meta": "Easy · code",
+       "id": "w5-fri-2"
+      },
+      {
+       "block": "Depth · stories and company",
+       "minutes": 20,
+       "app": "none",
+       "text": "Story 5: a project you led end to end. Draft it with a number and your role",
+       "id": "w5-fri-3"
+      },
+      {
+       "block": "Depth · stories and company",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "companies/amazon",
+       "text": "Company page: Amazon",
+       "meta": "Confirmed questions, Practise first list",
+       "id": "w5-fri-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w5-fri-5"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "dow": "sat",
+     "kind": "mock",
+     "label": "Sat Jan 9",
+     "items": [
+      {
+       "block": "Mock loop",
+       "minutes": 45,
+       "app": "gradient",
+       "gc": "problems/supervisor-worker-routing",
+       "text": "104. Supervisor-Worker Routing: unseen, 45 minutes, talk the whole time",
+       "meta": "Medium · code",
+       "id": "w5-sat-1"
+      },
+      {
+       "block": "Mock loop",
+       "minutes": 45,
+       "app": "gradient",
+       "gc": "problems/multi-tenant-support-platform",
+       "text": "206. Multi-Tenant Support Platform: unseen design, 45 minutes",
+       "meta": "Medium · design",
+       "id": "w5-sat-2"
+      },
+      {
+       "block": "Mock loop",
+       "minutes": 30,
+       "app": "none",
+       "text": "Debrief: score both against the rubric and add misses to the redo list",
+       "id": "w5-sat-3"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "dow": "sun",
+     "kind": "review",
+     "label": "Sun Jan 10",
+     "items": [
+      {
+       "block": "Review",
+       "minutes": 30,
+       "app": "gradient",
+       "gc": "profile",
+       "text": "Redo every problem that needed a hint this week, cold",
+       "meta": "Your solved list",
+       "id": "w5-sun-1"
+      },
+      {
+       "block": "Review",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "problems/agent-handoff-context",
+       "text": "105. Agent Handoff Context: cold, no hints",
+       "meta": "Medium · code",
+       "id": "w5-sun-2"
+      },
+      {
+       "block": "Review",
+       "minutes": 10,
+       "app": "styx",
+       "text": "Python family M15, plus 2 drills",
+       "styx": "family:M15",
+       "styxWeb": "#/families/M15",
+       "meta": "Styx coding round",
+       "id": "w5-sun-3"
+      },
+      {
+       "block": "Review",
+       "minutes": 0,
+       "app": "none",
+       "text": "Plan next week. Exit check: Design mock at 70% or more of the rubric",
+       "id": "w5-sun-4"
+      },
+      {
+       "block": "Job search (outside the 2 hours)",
+       "minutes": 0,
+       "app": "styx",
+       "text": "First screens, Tier 3 companies first",
+       "styx": "jobs:ai",
+       "styxWeb": "#/jobs",
+       "meta": "Styx jobs board",
+       "id": "w5-sun-5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Production and classical ML",
+   "dates": "Jan 11 – Jan 17",
+   "exit": "At least 2 onsites booked",
+   "jobs": "Tier 1 and Tier 2 screens; get onsites scheduled",
+   "days": [
+    {
+     "date": "2027-01-11",
+     "dow": "mon",
+     "kind": "weekday",
+     "label": "Mon Jan 11",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Guardrails and prompt injection",
+       "styx": "module:b07",
+       "styxWeb": "#/concept/8",
+       "meta": "Styx chapter 8",
+       "id": "w6-mon-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/ab-test-significance",
+       "text": "146. A/B Test Ship Decision with SRM Guard",
+       "meta": "Medium · code",
+       "id": "w6-mon-2"
+      },
+      {
+       "block": "Depth · design",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Worked example: case DP03 On-Call Incident Copilot",
+       "styx": "framework:dp03",
+       "styxWeb": "#/frameworks/dp03",
+       "meta": "Styx design case",
+       "id": "w6-mon-3"
+      },
+      {
+       "block": "Depth · design",
+       "minutes": 25,
+       "app": "gradient",
+       "gc": "problems/global-voice-agent",
+       "text": "215. Global Real-Time Voice Support Agent: 35-minute answer, then score it against the rubric",
+       "meta": "Hard · design",
+       "id": "w6-mon-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w6-mon-5"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "dow": "tue",
+     "kind": "weekday",
+     "label": "Tue Jan 12",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: MCP, tool registries and credentials",
+       "styx": "module:m11",
+       "styxWeb": "#/concept/16",
+       "meta": "Styx chapter 16",
+       "id": "w6-tue-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/ks-drift-detector",
+       "text": "136. KS Drift Detector with Bonferroni Correction",
+       "meta": "Medium · code",
+       "id": "w6-tue-2"
+      },
+      {
+       "block": "Depth · coding",
+       "minutes": 20,
+       "app": "styx",
+       "text": "Python family M16, plus 2 drills",
+       "styx": "family:M16",
+       "styxWeb": "#/families/M16",
+       "meta": "Styx coding round",
+       "id": "w6-tue-3"
+      },
+      {
+       "block": "Depth · coding",
+       "minutes": 20,
+       "app": "styx",
+       "text": "Python family M17, plus 2 drills",
+       "styx": "family:M17",
+       "styxWeb": "#/families/M17",
+       "meta": "Styx coding round",
+       "id": "w6-tue-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w6-tue-5"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "dow": "wed",
+     "kind": "weekday",
+     "label": "Wed Jan 13",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Feature stores and training-serving skew",
+       "styx": "module:m13",
+       "styxWeb": "#/concept/18",
+       "meta": "Styx chapter 18",
+       "id": "w6-wed-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/ewma-anomaly-detection",
+       "text": "140. EWMA Latency Anomaly Detector",
+       "meta": "Easy · code",
+       "id": "w6-wed-2"
+      },
+      {
+       "block": "Depth · second problem",
+       "minutes": 40,
+       "app": "gradient",
+       "gc": "problems/token-bucket-rate-limiter",
+       "text": "123. Per-Tenant RPM and TPM Rate Limiter",
+       "meta": "Medium · code",
+       "id": "w6-wed-3"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w6-wed-4"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "dow": "thu",
+     "kind": "weekday",
+     "label": "Thu Jan 14",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Guardrails and prompt injection",
+       "styx": "module:m11",
+       "styxWeb": "#/concept/8",
+       "meta": "Styx · the niche",
+       "id": "w6-thu-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/canary-analysis",
+       "text": "147. Canary Analysis: Promote, Roll Back or Extend",
+       "meta": "Medium · code",
+       "id": "w6-thu-2"
+      },
+      {
+       "block": "Depth · reliability niche",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "problems/red-team-suite-runner",
+       "text": "184. Red-Team Suite Runner with a Launch Gate",
+       "meta": "Medium · code",
+       "id": "w6-thu-3"
+      },
+      {
+       "block": "Depth · reliability niche",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "problems/tool-permission-scopes",
+       "text": "117. Tool Permission Scopes for Agents",
+       "meta": "Medium · code",
+       "id": "w6-thu-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w6-thu-5"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "dow": "fri",
+     "kind": "weekday",
+     "label": "Fri Jan 15",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Observability: traces, drift and alerts",
+       "styx": "module:m14",
+       "styxWeb": "#/concept/19",
+       "meta": "Styx chapter 19",
+       "id": "w6-fri-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/decision-tree-classifier",
+       "text": "21. Decision Tree Classifier (CART)",
+       "meta": "Hard · code",
+       "id": "w6-fri-2"
+      },
+      {
+       "block": "Depth · stories and company",
+       "minutes": 20,
+       "app": "none",
+       "text": "Story 6: a failure and what changed after it. Draft it with a number and your role",
+       "id": "w6-fri-3"
+      },
+      {
+       "block": "Depth · stories and company",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "companies/dell",
+       "text": "Company page: Dell",
+       "meta": "Confirmed questions, Practise first list",
+       "id": "w6-fri-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w6-fri-5"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "dow": "sat",
+     "kind": "mock",
+     "label": "Sat Jan 16",
+     "items": [
+      {
+       "block": "Mock loop",
+       "minutes": 45,
+       "app": "gradient",
+       "gc": "problems/idempotent-tool-execution",
+       "text": "119. Idempotent Side-Effecting Tool Calls: unseen, 45 minutes, talk the whole time",
+       "meta": "Easy · code",
+       "id": "w6-sat-1"
+      },
+      {
+       "block": "Mock loop",
+       "minutes": 45,
+       "app": "gradient",
+       "gc": "problems/hallucination-incident-response",
+       "text": "311. Production Hallucination Incident Response: unseen design, 45 minutes",
+       "meta": "Medium · design",
+       "id": "w6-sat-2"
+      },
+      {
+       "block": "Mock loop",
+       "minutes": 30,
+       "app": "none",
+       "text": "Debrief: score both against the rubric and add misses to the redo list",
+       "id": "w6-sat-3"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-17",
+     "dow": "sun",
+     "kind": "review",
+     "label": "Sun Jan 17",
+     "items": [
+      {
+       "block": "Review",
+       "minutes": 30,
+       "app": "gradient",
+       "gc": "profile",
+       "text": "Redo every problem that needed a hint this week, cold",
+       "meta": "Your solved list",
+       "id": "w6-sun-1"
+      },
+      {
+       "block": "Review",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "problems/transactional-outbox",
+       "text": "172. Transactional Outbox That Survives Crashes: cold, no hints",
+       "meta": "Medium · code",
+       "id": "w6-sun-2"
+      },
+      {
+       "block": "Review",
+       "minutes": 10,
+       "app": "styx",
+       "text": "Python family M18, plus 2 drills",
+       "styx": "family:M18",
+       "styxWeb": "#/families/M18",
+       "meta": "Styx coding round",
+       "id": "w6-sun-3"
+      },
+      {
+       "block": "Review",
+       "minutes": 0,
+       "app": "none",
+       "text": "Plan next week. Exit check: At least 2 onsites booked",
+       "id": "w6-sun-4"
+      },
+      {
+       "block": "Job search (outside the 2 hours)",
+       "minutes": 0,
+       "app": "styx",
+       "text": "Tier 1 and Tier 2 screens; get onsites scheduled",
+       "styx": "jobs:ai",
+       "styxWeb": "#/jobs",
+       "meta": "Styx jobs board",
+       "id": "w6-sun-5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Leadership and stories",
+   "dates": "Jan 18 – Jan 24",
+   "exit": "8 stories, each told in 2 minutes",
+   "jobs": "Onsites: research each panel on its company page",
+   "days": [
+    {
+     "date": "2027-01-18",
+     "dow": "mon",
+     "kind": "weekday",
+     "label": "Mon Jan 18",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: The forward deployed engineer",
+       "styx": "module:m30",
+       "styxWeb": "#/concept/9",
+       "meta": "Styx chapter 9",
+       "id": "w7-mon-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/influence-without-authority-stories",
+       "text": "317. Influence Without Authority: Story Bank",
+       "meta": "Medium · design",
+       "id": "w7-mon-2"
+      },
+      {
+       "block": "Depth · design",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Worked example: case UF10 Enterprise AI Coworker Platform",
+       "styx": "unified:UF10",
+       "styxWeb": "#/unified/UF10",
+       "meta": "Styx design case",
+       "id": "w7-mon-3"
+      },
+      {
+       "block": "Depth · design",
+       "minutes": 25,
+       "app": "gradient",
+       "gc": "problems/pushing-back-ceo-deadline",
+       "text": "315. Pushing Back on a CEO Deadline: 35-minute answer, then score it against the rubric",
+       "meta": "Medium · design",
+       "id": "w7-mon-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w7-mon-5"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "dow": "tue",
+     "kind": "weekday",
+     "label": "Tue Jan 19",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Enterprise multi-agent platforms",
+       "styx": "module:m18",
+       "styxWeb": "#/concept/24",
+       "meta": "Styx chapter 24",
+       "id": "w7-tue-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/conflict-and-failure-stories",
+       "text": "318. Conflict and Failure: Story Bank",
+       "meta": "Medium · design",
+       "id": "w7-tue-2"
+      },
+      {
+       "block": "Depth · coding",
+       "minutes": 20,
+       "app": "styx",
+       "text": "Python family M19, plus 2 drills",
+       "styx": "family:M19",
+       "styxWeb": "#/families/M19",
+       "meta": "Styx coding round",
+       "id": "w7-tue-3"
+      },
+      {
+       "block": "Depth · coding",
+       "minutes": 20,
+       "app": "styx",
+       "text": "Python family M20, plus 2 drills",
+       "styx": "family:M20",
+       "styxWeb": "#/families/M20",
+       "meta": "Styx coding round",
+       "id": "w7-tue-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w7-tue-5"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "dow": "wed",
+     "kind": "weekday",
+     "label": "Wed Jan 20",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: The AI coworker",
+       "styx": "module:m20",
+       "styxWeb": "#/concept/26",
+       "meta": "Styx chapter 26",
+       "id": "w7-wed-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/memory-under-token-budget",
+       "text": "107. Conversation Memory under a Token Budget",
+       "meta": "Medium · code",
+       "id": "w7-wed-2"
+      },
+      {
+       "block": "Depth · second problem",
+       "minutes": 40,
+       "app": "gradient",
+       "gc": "problems/gateway-failover-hedging",
+       "text": "134. Hedged Requests with Failover in an LLM Gateway",
+       "meta": "Hard · code",
+       "id": "w7-wed-3"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w7-wed-4"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "dow": "thu",
+     "kind": "weekday",
+     "label": "Thu Jan 21",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Agent Fault Injection 101: fault injection as a release gate",
+       "styx": "module:m34",
+       "styxWeb": "#/concept/12",
+       "meta": "Styx · the niche",
+       "id": "w7-thu-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/citation-hallucination-check",
+       "text": "142. Citation Hallucination Check",
+       "meta": "Medium · code",
+       "id": "w7-thu-2"
+      },
+      {
+       "block": "Depth · reliability niche",
+       "minutes": 40,
+       "app": "gradient",
+       "gc": "problems/agent-reliability-test-platform",
+       "text": "216. Agent Reliability Test Platform",
+       "meta": "Hard · design",
+       "id": "w7-thu-3"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w7-thu-4"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "dow": "fri",
+     "kind": "weekday",
+     "label": "Fri Jan 22",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Full-stack synthesis and choosing frameworks",
+       "styx": "module:m22",
+       "styxWeb": "#/concept/28",
+       "meta": "Styx chapter 28",
+       "id": "w7-fri-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/tool-args-schema-validation",
+       "text": "113. Validate Tool-Call Arguments Against a JSON Schema",
+       "meta": "Medium · code",
+       "id": "w7-fri-2"
+      },
+      {
+       "block": "Depth · stories and company",
+       "minutes": 20,
+       "app": "none",
+       "text": "Story 7: influencing without authority. Draft it with a number and your role",
+       "id": "w7-fri-3"
+      },
+      {
+       "block": "Depth · stories and company",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "companies/ibm",
+       "text": "Company page: IBM",
+       "meta": "Confirmed questions, Practise first list",
+       "id": "w7-fri-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w7-fri-5"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "dow": "sat",
+     "kind": "mock",
+     "label": "Sat Jan 23",
+     "items": [
+      {
+       "block": "Mock loop",
+       "minutes": 45,
+       "app": "gradient",
+       "gc": "problems/policy-engine",
+       "text": "160. Agent Authorization Policy Engine: unseen, 45 minutes, talk the whole time",
+       "meta": "Medium · code",
+       "id": "w7-sat-1"
+      },
+      {
+       "block": "Mock loop",
+       "minutes": 45,
+       "app": "gradient",
+       "gc": "problems/explaining-eval-regression",
+       "text": "316. Explaining an Eval Regression to Non-technical Leaders: unseen design, 45 minutes",
+       "meta": "Medium · design",
+       "id": "w7-sat-2"
+      },
+      {
+       "block": "Mock loop",
+       "minutes": 30,
+       "app": "none",
+       "text": "Debrief: score both against the rubric and add misses to the redo list",
+       "id": "w7-sat-3"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-24",
+     "dow": "sun",
+     "kind": "review",
+     "label": "Sun Jan 24",
+     "items": [
+      {
+       "block": "Review",
+       "minutes": 30,
+       "app": "gradient",
+       "gc": "profile",
+       "text": "Redo every problem that needed a hint this week, cold",
+       "meta": "Your solved list",
+       "id": "w7-sun-1"
+      },
+      {
+       "block": "Review",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "problems/plan-and-execute-replan",
+       "text": "106. Plan-and-Execute with Replanning: cold, no hints",
+       "meta": "Hard · code",
+       "id": "w7-sun-2"
+      },
+      {
+       "block": "Review",
+       "minutes": 10,
+       "app": "styx",
+       "text": "Python family M21, plus 2 drills",
+       "styx": "family:M21",
+       "styxWeb": "#/families/M21",
+       "meta": "Styx coding round",
+       "id": "w7-sun-3"
+      },
+      {
+       "block": "Review",
+       "minutes": 0,
+       "app": "none",
+       "text": "Plan next week. Exit check: 8 stories, each told in 2 minutes",
+       "id": "w7-sun-4"
+      },
+      {
+       "block": "Job search (outside the 2 hours)",
+       "minutes": 0,
+       "app": "styx",
+       "text": "Onsites: research each panel on its company page",
+       "styx": "jobs:ai",
+       "styxWeb": "#/jobs",
+       "meta": "Styx jobs board",
+       "id": "w7-sun-5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Full-loop designs",
+   "dates": "Jan 25 – Jan 31",
+   "exit": "Offers in hand or final rounds booked",
+   "jobs": "Onsites, then negotiate level and offers together",
+   "days": [
+    {
+     "date": "2027-01-25",
+     "dow": "mon",
+     "kind": "weekday",
+     "label": "Mon Jan 25",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Agent system design method",
+       "styx": "module:m12",
+       "styxWeb": "#/concept/17",
+       "meta": "Styx chapter 17",
+       "id": "w8-mon-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/self-hosted-llm-serving",
+       "text": "214. Self-Hosted LLM Serving for a Regulated Insurer",
+       "meta": "Hard · design",
+       "id": "w8-mon-2"
+      },
+      {
+       "block": "Depth · design",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Worked example: case UF05 Multi-Tenant Support Platform",
+       "styx": "unified:UF05",
+       "styxWeb": "#/unified/UF05",
+       "meta": "Styx design case",
+       "id": "w8-mon-3"
+      },
+      {
+       "block": "Depth · design",
+       "minutes": 25,
+       "app": "gradient",
+       "gc": "problems/llm-gateway-cost-controls",
+       "text": "207. LLM Gateway with Cost Controls: 35-minute answer, then score it against the rubric",
+       "meta": "Medium · design",
+       "id": "w8-mon-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w8-mon-5"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "dow": "tue",
+     "kind": "weekday",
+     "label": "Tue Jan 26",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Telecom acquisition system design",
+       "styx": "module:m16",
+       "styxWeb": "#/concept/22",
+       "meta": "Styx chapter 22",
+       "id": "w8-tue-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/bank-kyc-agent",
+       "text": "212. Bank KYC and AML Case Agent",
+       "meta": "Hard · design",
+       "id": "w8-tue-2"
+      },
+      {
+       "block": "Depth · coding",
+       "minutes": 40,
+       "app": "styx",
+       "text": "Python family M22, plus 2 drills",
+       "styx": "family:M22",
+       "styxWeb": "#/families/M22",
+       "meta": "Styx coding round",
+       "id": "w8-tue-3"
+      },
+      {
+       "block": "Depth · coding",
+       "minutes": 20,
+       "app": "none",
+       "text": "Redo your two weakest families from the scoreboard",
+       "id": "w8-tue-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w8-tue-5"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "dow": "wed",
+     "kind": "weekday",
+     "label": "Wed Jan 27",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Banking: loans and payments under regulation",
+       "styx": "module:m17",
+       "styxWeb": "#/concept/23",
+       "meta": "Styx chapter 23",
+       "id": "w8-wed-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/multi-agent-vote",
+       "text": "108. Multi-Agent Weighted Vote",
+       "meta": "Easy · code",
+       "id": "w8-wed-2"
+      },
+      {
+       "block": "Depth · second problem",
+       "minutes": 40,
+       "app": "gradient",
+       "gc": "problems/oauth-single-flight-refresh",
+       "text": "120. Single-Flight OAuth Token Refresh",
+       "meta": "Medium · code",
+       "id": "w8-wed-3"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w8-wed-4"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "dow": "thu",
+     "kind": "weekday",
+     "label": "Thu Jan 28",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Eval harnesses, LLM judges and A/B tests",
+       "styx": "module:m05",
+       "styxWeb": "#/concept/12",
+       "meta": "Styx · the niche",
+       "id": "w8-thu-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/map-reduce-documents",
+       "text": "109. Map-Reduce Document Summarization",
+       "meta": "Medium · code",
+       "id": "w8-thu-2"
+      },
+      {
+       "block": "Depth · reliability niche",
+       "minutes": 40,
+       "app": "none",
+       "text": "Portfolio repo: final README with the results table",
+       "id": "w8-thu-3"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w8-thu-4"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-29",
+     "dow": "fri",
+     "kind": "weekday",
+     "label": "Fri Jan 29",
+     "items": [
+      {
+       "block": "Recall",
+       "minutes": 15,
+       "app": "styx",
+       "text": "Recall: Worked system designs",
+       "styx": "framework:dp02",
+       "styxWeb": "#/concept/30",
+       "meta": "Styx chapter 30",
+       "id": "w8-fri-1"
+      },
+      {
+       "block": "Timed problem",
+       "minutes": 50,
+       "app": "gradient",
+       "gc": "problems/trace-critical-path",
+       "text": "112. Agent Trace Critical Path",
+       "meta": "Medium · code",
+       "id": "w8-fri-2"
+      },
+      {
+       "block": "Depth · stories and company",
+       "minutes": 20,
+       "app": "none",
+       "text": "Story 8: your 60-second pitch: what you build, one number, the reliability harness. Draft it with a number and your role",
+       "id": "w8-fri-3"
+      },
+      {
+       "block": "Depth · stories and company",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "companies/visa",
+       "text": "Company page: Visa",
+       "meta": "Confirmed questions, Practise first list",
+       "id": "w8-fri-4"
+      },
+      {
+       "block": "Say it out loud",
+       "minutes": 15,
+       "app": "none",
+       "text": "Explain today's problem in 2 minutes, record a voice memo, update the scoreboard",
+       "id": "w8-fri-5"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-30",
+     "dow": "sat",
+     "kind": "mock",
+     "label": "Sat Jan 30",
+     "items": [
+      {
+       "block": "Mock loop",
+       "minutes": 45,
+       "app": "gradient",
+       "gc": "problems/tool-registry-versioning",
+       "text": "121. Tool Registry with Semver Resolution: unseen, 45 minutes, talk the whole time",
+       "meta": "Easy · code",
+       "id": "w8-sat-1"
+      },
+      {
+       "block": "Mock loop",
+       "minutes": 45,
+       "app": "gradient",
+       "gc": "problems/agent-eval-observability",
+       "text": "209. Agent Evals and Observability: unseen design, 45 minutes",
+       "meta": "Medium · design",
+       "id": "w8-sat-2"
+      },
+      {
+       "block": "Mock loop",
+       "minutes": 30,
+       "app": "none",
+       "text": "Debrief: score both against the rubric and add misses to the redo list",
+       "id": "w8-sat-3"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-31",
+     "dow": "sun",
+     "kind": "review",
+     "label": "Sun Jan 31",
+     "items": [
+      {
+       "block": "Review",
+       "minutes": 30,
+       "app": "gradient",
+       "gc": "profile",
+       "text": "Redo every problem that needed a hint this week, cold",
+       "meta": "Your solved list",
+       "id": "w8-sun-1"
+      },
+      {
+       "block": "Review",
+       "minutes": 20,
+       "app": "gradient",
+       "gc": "problems/prompt-caching-cost",
+       "text": "128. Prompt Caching Cost Model: cold, no hints",
+       "meta": "Easy · code",
+       "id": "w8-sun-2"
+      },
+      {
+       "block": "Review",
+       "minutes": 0,
+       "app": "none",
+       "text": "Plan next week. Exit check: Offers in hand or final rounds booked",
+       "id": "w8-sun-3"
+      },
+      {
+       "block": "Job search (outside the 2 hours)",
+       "minutes": 0,
+       "app": "styx",
+       "text": "Onsites, then negotiate level and offers together",
+       "styx": "jobs:ai",
+       "styxWeb": "#/jobs",
+       "meta": "Styx jobs board",
+       "id": "w8-sun-4"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

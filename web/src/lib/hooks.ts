@@ -1,7 +1,7 @@
 import { useEffect, useState, useSyncExternalStore } from "react";
-import { loadCompanies, loadIndex } from "./data";
+import { loadCompanies, loadDailyPlan, loadIndex } from "./data";
 import { getAttempted, getSolved, getTheme, PROGRESS_EVENT } from "./storage";
-import type { CompanyIndex, ProblemIndex } from "./types";
+import type { CompanyIndex, DailyPlan, ProblemIndex } from "./types";
 
 export function useIndex(): { index: ProblemIndex | null; error: string } {
   const [index, setIndex] = useState<ProblemIndex | null>(null);
@@ -31,6 +31,21 @@ export function useCompanies(): { companies: CompanyIndex | null; error: string 
     };
   }, []);
   return { companies, error };
+}
+
+export function useDailyPlan(): { plan: DailyPlan | null; error: string } {
+  const [plan, setPlan] = useState<DailyPlan | null>(null);
+  const [error, setError] = useState("");
+  useEffect(() => {
+    let live = true;
+    loadDailyPlan()
+      .then((p) => live && setPlan(p))
+      .catch((e) => live && setError(String(e.message ?? e)));
+    return () => {
+      live = false;
+    };
+  }, []);
+  return { plan, error };
 }
 
 let progressVersion = 0;
