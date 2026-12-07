@@ -1,0 +1,19 @@
+{
+  "id": 92,
+  "slug": "data-parallel-gradient-averaging",
+  "title": "Data-Parallel Gradient Averaging",
+  "difficulty": "Easy",
+  "category": "optim",
+  "tags": ["Optimizers", "Distributed Training", "Linear Models"],
+  "mode": "function",
+  "entry": "data_parallel_sgd_step",
+  "signature": "def data_parallel_sgd_step(w, b, X_shards, y_shards, lr) -> tuple",
+  "compare": {"rtol": 1e-6, "atol": 1e-9},
+  "time_limit_ms": 2000,
+  "hints": [
+    "Each worker computes the gradient of the MSE averaged over its own shard: dw_k = (2/n_k) X_k^T r_k and db_k = (2/n_k) sum(r_k), where r_k = X_k w + b - y_k.",
+    "The full-batch gradient is a sum over all n rows divided by n. Worker k's mean gradient already divides by n_k, so multiply it back by n_k and divide by n: the weight is n_k / n, not 1 / K.",
+    "An empty shard has no mean. Report zeros for it and skip it in the combine; its weight n_k / n is 0 anyway, but 0 * nan is still nan."
+  ],
+  "related": ["gradient-accumulation-steps", "linear-regression-gradient-descent", "sgd-momentum"]
+}

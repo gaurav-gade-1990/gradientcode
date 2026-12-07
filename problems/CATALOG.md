@@ -112,3 +112,10 @@ The id, slug, difficulty and one-line spec for every problem. Writers may refine
 - 0089 q-learning-update, Easy. Apply a list of transitions (s,a,r,s',done) to a Q table.
 - 0090 gae-advantages, Medium. GAE(γ, λ) with done masks and a bootstrap value; return advantages and returns.
 - 0091 reinforce-loss-gradient, Medium. Discounted returns, normalized baseline, policy-gradient loss and its gradient w.r.t. logits for a softmax policy.
+
+## Distributed training and interpretability (92–95)
+- 0092 data-parallel-gradient-averaging, Easy (optim). K workers with uneven (possibly empty) shards compute local MSE gradients for linear regression; combine them weighted by shard size and take one SGD step, which must equal the single-worker step. Returns the new parameters and the per-worker gradients.
+- 0093 gradient-accumulation-steps, Medium (optim). One pass of linear regression with micro-batches grouped into accumulation windows; each micro-batch gradient is scaled by its share of the window's rows, so every step (short last micro-batch and short last window included) equals the large-batch step on that window.
+- 0094 linear-probe, Medium (classic-ml). Train a logistic probe on given activations (zero init, fixed lr and iterations), plus an independent control probe on labels shuffled by a given permutation; return weights, bias, accuracy and control accuracy (predict 1 when the logit is >= 0).
+- 0095 activation-patching, Easy (nn). On a two-layer ReLU MLP, patch each hidden unit's clean pre-activation into the corrupted run and return the change in the target logit (patched minus corrupted), shape (hidden,).
+

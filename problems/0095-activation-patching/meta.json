@@ -1,0 +1,20 @@
+{
+  "id": 95,
+  "slug": "activation-patching",
+  "title": "Activation Patching in a Two-Layer MLP",
+  "difficulty": "Easy",
+  "category": "nn",
+  "tags": ["Interpretability", "Forward Pass", "Causal Analysis"],
+  "mode": "function",
+  "entry": "activation_patching",
+  "signature": "def activation_patching(x_clean: np.ndarray, x_corrupt: np.ndarray, W1: np.ndarray, b1: np.ndarray, W2: np.ndarray, b2: np.ndarray, target: int) -> np.ndarray",
+  "compare": {"rtol": 1e-6, "atol": 1e-9},
+  "time_limit_ms": 2000,
+  "hints": [
+    "Compute both pre-activation vectors once: z_clean = x_clean @ W1 + b1 and z_corrupt = x_corrupt @ W1 + b1.",
+    "For unit j, start from a copy of z_corrupt, overwrite entry j with z_clean[j], then apply ReLU and the second layer.",
+    "The baseline is the corrupted run's target logit. Subtract it from each patched logit.",
+    "Copy z_corrupt for every unit. Patching in place leaves earlier patches in for later units."
+  ],
+  "related": ["dense-layer-forward-backward", "activation-functions", "linear-probe"]
+}
