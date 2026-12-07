@@ -112,3 +112,27 @@ export function loadDailyPlan(): Promise<DailyPlan> {
   }
   return planPromise;
 }
+
+/** The fenced block under "## The blank template" in the study method guide. */
+export function methodTemplate(md: string): string {
+  const m = md.match(/## The blank template[\s\S]*?```\n([\s\S]*?)```/);
+  return m ? m[1] : "";
+}
+
+let methodPromise: Promise<string> | null = null;
+
+/** The study method guide (problems/study-method.md). */
+export function loadStudyMethod(): Promise<string> {
+  if (!methodPromise) {
+    methodPromise = fetch(`${BASE}study-method.md`)
+      .then((r) => {
+        if (!r.ok) throw new Error(`study-method.md: HTTP ${r.status}`);
+        return r.text();
+      })
+      .catch((e) => {
+        methodPromise = null;
+        throw e;
+      });
+  }
+  return methodPromise;
+}

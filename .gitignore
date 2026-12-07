@@ -17,3 +17,4 @@ ios/GradientCode/Content/
 ios/*.xcodeproj/
 web/playwright.chrome.config.ts
 web/public/daily-plan.json
+web/public/study-method.md

@@ -64,7 +64,12 @@ struct HTMLView: UIViewRepresentable {
         /// Links in problem text open in Safari instead of replacing the page.
         func webView(_ webView: WKWebView, decidePolicyFor action: WKNavigationAction) async -> WKNavigationActionPolicy {
             guard action.navigationType == .linkActivated, let url = action.request.url else { return .allow }
-            if url.scheme == "http" || url.scheme == "https" { await UIApplication.shared.open(url) }
+            if url.scheme == "http" || url.scheme == "https" {
+                await UIApplication.shared.open(url)
+            } else if url.path.hasPrefix("/problems/"), let app = URL(string: "gradientcode:/" + url.path) {
+                // A site-relative problem link (in the study guide) opens that problem in this app.
+                await UIApplication.shared.open(app)
+            }
             return .cancel
         }
     }

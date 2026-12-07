@@ -63,6 +63,10 @@ def main():
                         del it["gc"]
         with open(os.path.join(ROOT, "web", "public", "daily-plan.json"), "w") as f:
             json.dump(plan, f, separators=(",", ":"), ensure_ascii=False)
+    # The study method guide (problems/study-method.md), served as is for the My Plan page.
+    method = os.path.join(ROOT, "problems", "study-method.md")
+    if os.path.exists(method):
+        shutil.copy(method, os.path.join(ROOT, "web", "public", "study-method.md"))
     print("built %d problems -> %s%s" % (len(index), os.path.relpath(OUT, ROOT), " (skipped %d)" % len(skipped) if skipped else ""))
 
 

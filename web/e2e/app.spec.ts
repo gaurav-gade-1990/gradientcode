@@ -307,3 +307,16 @@ test("my plan shows day 1 before the plan starts", async ({ page }) => {
   await expect(page.getByTestId("plan-today")).toContainText("Mon Dec 7");
   await expect(page.getByText("Starts Monday")).toBeVisible();
 });
+
+test("the study method guide opens from my plan and copies its template", async ({ page, context }) => {
+  await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+  await page.goto("/plan");
+  await page.getByTestId("method-link").click();
+  await expect(page.getByTestId("study-method")).toContainText("The seven steps");
+  await expect(page.getByTestId("study-method")).toContainText("Worked example: gradient accumulation");
+  await page.getByTestId("copy-template").click();
+  await expect(page.getByTestId("copy-template")).toHaveText("Copied");
+  const clip = await page.evaluate(() => navigator.clipboard.readText());
+  expect(clip).toContain("INTERVIEW LINE:");
+  expect(clip).not.toContain("```");
+});

@@ -8,8 +8,25 @@ final class ContentStore {
     private(set) var index: ProblemIndex?
     private(set) var companies: CompanyIndex?
     private(set) var loadError: String?
+
+    /// The first code block after the "blank template" heading, with HTML entities and tags removed.
+    static func template(fromHTML html: String) -> String? {
+        guard let head = html.range(of: "The blank template"),
+              let start = html.range(of: "<code", range: head.upperBound..<html.endIndex),
+              let open = html.range(of: ">", range: start.upperBound..<html.endIndex),
+              let end = html.range(of: "</code>", range: open.upperBound..<html.endIndex) else { return nil }
+        var s = String(html[open.upperBound..<end.lowerBound])
+        s = s.replacingOccurrences(of: "<[^>]+>", with: "", options: .regularExpression)
+        for (e, c) in [("&lt;", "<"), ("&gt;", ">"), ("&quot;", "\""), ("&#x27;", "'"), ("&#39;", "'"), ("&amp;", "&")] {
+            s = s.replacingOccurrences(of: e, with: c)
+        }
+        return s
+    }
     /// The day-by-day prep plan; nil when the bundle has none.
     private(set) var dailyPlan: DailyPlan?
+    /// The study method guide as HTML, and its blank template as plain text.
+    private(set) var studyMethodHTML: String?
+    private(set) var studyMethodTemplate: String?
     private var docCache: [String: ProblemDoc] = [:]
 
     init(directory: URL? = Bundle.main.url(forResource: "Content", withExtension: nil)) {
@@ -18,6 +35,8 @@ final class ContentStore {
             index = try Self.decode(ProblemIndex.self, at: self.directory.appending(path: "index.json"))
             companies = try Self.decode(CompanyIndex.self, at: self.directory.appending(path: "companies.json"))
             dailyPlan = try? Self.decode(DailyPlan.self, at: self.directory.appending(path: "daily-plan.json"))
+            studyMethodHTML = try? String(contentsOf: self.directory.appending(path: "study-method.html"), encoding: .utf8)
+            studyMethodTemplate = studyMethodHTML.flatMap { Self.template(fromHTML: $0) }
         } catch {
             loadError = "Could not read the bundled content: \(error.localizedDescription)"
         }
